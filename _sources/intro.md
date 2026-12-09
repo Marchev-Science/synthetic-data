@@ -2,6 +2,10 @@
 
 **Methods and Code** — a collection of Python implementations covering the main approaches to synthetic tabular data generation.
 
+**Publisher:** Eudaimonia Production Ltd., Sofia, Bulgaria
+
+**Publication DOI:** [![10.5281/zenodo.25026098](https://zenodo.org/badge/DOI/10.5281/zenodo.25026098.svg)](https://doi.org/10.5281/zenodo.25026098)
+
 ```{admonition} Dataset
 :class: tip
 The synthesised dataset produced by these methods is published on Hugging Face:

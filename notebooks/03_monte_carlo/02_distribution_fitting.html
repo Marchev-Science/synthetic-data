@@ -391,8 +391,8 @@ document.write(`
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Define the inputs and their probability distributions</span>
-<span class="n">inputs</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;input_1&quot;</span><span class="p">:</span> <span class="p">{</span><span class="s2">&quot;mean&quot;</span><span class="p">:</span> <span class="mi">10</span><span class="p">,</span> <span class="s2">&quot;std_dev&quot;</span><span class="p">:</span> <span class="mi">2</span><span class="p">},</span>
-          <span class="s2">&quot;input_2&quot;</span><span class="p">:</span> <span class="p">{</span><span class="s2">&quot;mean&quot;</span><span class="p">:</span> <span class="mi">20</span><span class="p">,</span> <span class="s2">&quot;std_dev&quot;</span><span class="p">:</span> <span class="mi">3</span><span class="p">}}</span>
+<span class="n">inputs</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"input_1"</span><span class="p">:</span> <span class="p">{</span><span class="s2">"mean"</span><span class="p">:</span> <span class="mi">10</span><span class="p">,</span> <span class="s2">"std_dev"</span><span class="p">:</span> <span class="mi">2</span><span class="p">},</span>
+          <span class="s2">"input_2"</span><span class="p">:</span> <span class="p">{</span><span class="s2">"mean"</span><span class="p">:</span> <span class="mi">20</span><span class="p">,</span> <span class="s2">"std_dev"</span><span class="p">:</span> <span class="mi">3</span><span class="p">}}</span>
 </pre></div>
 </div>
 </div>
@@ -416,8 +416,8 @@ document.write(`
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Run the simulation</span>
 <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">num_iterations</span><span class="p">):</span>
     <span class="c1"># Generate random values for each input based on its distribution</span>
-    <span class="n">input_1</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">random</span><span class="o">.</span><span class="n">normal</span><span class="p">(</span><span class="n">inputs</span><span class="p">[</span><span class="s2">&quot;input_1&quot;</span><span class="p">][</span><span class="s2">&quot;mean&quot;</span><span class="p">],</span> <span class="n">inputs</span><span class="p">[</span><span class="s2">&quot;input_1&quot;</span><span class="p">][</span><span class="s2">&quot;std_dev&quot;</span><span class="p">])</span>
-    <span class="n">input_2</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">random</span><span class="o">.</span><span class="n">normal</span><span class="p">(</span><span class="n">inputs</span><span class="p">[</span><span class="s2">&quot;input_2&quot;</span><span class="p">][</span><span class="s2">&quot;mean&quot;</span><span class="p">],</span> <span class="n">inputs</span><span class="p">[</span><span class="s2">&quot;input_2&quot;</span><span class="p">][</span><span class="s2">&quot;std_dev&quot;</span><span class="p">])</span>
+    <span class="n">input_1</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">random</span><span class="o">.</span><span class="n">normal</span><span class="p">(</span><span class="n">inputs</span><span class="p">[</span><span class="s2">"input_1"</span><span class="p">][</span><span class="s2">"mean"</span><span class="p">],</span> <span class="n">inputs</span><span class="p">[</span><span class="s2">"input_1"</span><span class="p">][</span><span class="s2">"std_dev"</span><span class="p">])</span>
+    <span class="n">input_2</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">random</span><span class="o">.</span><span class="n">normal</span><span class="p">(</span><span class="n">inputs</span><span class="p">[</span><span class="s2">"input_2"</span><span class="p">][</span><span class="s2">"mean"</span><span class="p">],</span> <span class="n">inputs</span><span class="p">[</span><span class="s2">"input_2"</span><span class="p">][</span><span class="s2">"std_dev"</span><span class="p">])</span>
 
     <span class="c1"># Calculate the output of the model</span>
     <span class="n">output</span> <span class="o">=</span> <span class="n">input_1</span><span class="o">**</span><span class="mi">2</span> <span class="o">+</span><span class="n">input_1</span><span class="o">*</span><span class="n">input_2</span><span class="o">+</span> <span class="n">input_2</span><span class="o">**</span><span class="mi">2</span>
@@ -447,14 +447,14 @@ document.write(`
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Visualize the results</span>
-<span class="n">sns</span><span class="o">.</span><span class="n">set_style</span><span class="p">(</span><span class="s1">&#39;white&#39;</span><span class="p">)</span>
-<span class="n">sns</span><span class="o">.</span><span class="n">set_context</span><span class="p">(</span><span class="s2">&quot;paper&quot;</span><span class="p">,</span> <span class="n">font_scale</span> <span class="o">=</span> <span class="mi">2</span><span class="p">)</span>
+<span class="n">sns</span><span class="o">.</span><span class="n">set_style</span><span class="p">(</span><span class="s1">'white'</span><span class="p">)</span>
+<span class="n">sns</span><span class="o">.</span><span class="n">set_context</span><span class="p">(</span><span class="s2">"paper"</span><span class="p">,</span> <span class="n">font_scale</span> <span class="o">=</span> <span class="mi">2</span><span class="p">)</span>
 
-<span class="n">sns</span><span class="o">.</span><span class="n">displot</span><span class="p">(</span><span class="n">data</span><span class="o">=</span><span class="n">results</span><span class="p">,</span> <span class="n">x</span><span class="o">=</span><span class="n">results</span><span class="p">,</span> <span class="n">kind</span><span class="o">=</span><span class="s2">&quot;hist&quot;</span><span class="p">,</span> <span class="n">bins</span> <span class="o">=</span> <span class="mi">100</span><span class="p">,</span> <span class="n">aspect</span> <span class="o">=</span> <span class="mf">1.5</span><span class="p">)</span>
+<span class="n">sns</span><span class="o">.</span><span class="n">displot</span><span class="p">(</span><span class="n">data</span><span class="o">=</span><span class="n">results</span><span class="p">,</span> <span class="n">x</span><span class="o">=</span><span class="n">results</span><span class="p">,</span> <span class="n">kind</span><span class="o">=</span><span class="s2">"hist"</span><span class="p">,</span> <span class="n">bins</span> <span class="o">=</span> <span class="mi">100</span><span class="p">,</span> <span class="n">aspect</span> <span class="o">=</span> <span class="mf">1.5</span><span class="p">)</span>
 
 <span class="c1"># Print the results</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Mean result: &quot;</span><span class="p">,</span> <span class="n">mean_result</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Standard deviation of result: &quot;</span><span class="p">,</span> <span class="n">std_dev_result</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Mean result: "</span><span class="p">,</span> <span class="n">mean_result</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Standard deviation of result: "</span><span class="p">,</span> <span class="n">std_dev_result</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -469,7 +469,7 @@ Standard deviation of result:  170.11285061019177
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">f</span> <span class="o">=</span> <span class="n">Fitter</span><span class="p">(</span><span class="n">results</span><span class="p">,</span><span class="n">distributions</span><span class="o">=</span><span class="n">get_distributions</span><span class="p">(),</span><span class="n">timeout</span><span class="o">=</span><span class="mi">60</span><span class="p">,</span><span class="n">bins</span><span class="o">=</span><span class="mi">50</span><span class="p">)</span><span class="c1">#,xmin=0.1, xmax=1 ) </span>
-<span class="c1">#get_common_distributions() ##[&#39;gamma&#39;,&#39;lognorm&#39;,&quot;beta&quot;,&quot;burr&quot;,&quot;norm&quot;]</span>
+<span class="c1">#get_common_distributions() ##['gamma','lognorm',"beta","burr","norm"]</span>
 <span class="n">f</span><span class="o">.</span><span class="n">fit</span><span class="p">()</span>
 
 <span class="n">f</span><span class="o">.</span><span class="n">summary</span><span class="p">()</span>
@@ -592,15 +592,15 @@ Fitting 109 distributions: 100%|██████████████| 109/
 </div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">best_m</span><span class="o">=</span><span class="n">f</span><span class="o">.</span><span class="n">get_best</span><span class="p">(</span><span class="n">method</span> <span class="o">=</span> <span class="s1">&#39;sumsquare_error&#39;</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">best_m</span><span class="o">=</span><span class="n">f</span><span class="o">.</span><span class="n">get_best</span><span class="p">(</span><span class="n">method</span> <span class="o">=</span> <span class="s1">'sumsquare_error'</span><span class="p">)</span>
 <span class="n">best_m</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>{&#39;powernorm&#39;: {&#39;c&#39;: 0.17991120337774258,
-  &#39;loc&#39;: 514.1173194334983,
-  &#39;scale&#39;: 93.54968282371107}}
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>{'powernorm': {'c': 0.17991120337774258,
+  'loc': 514.1173194334983,
+  'scale': 93.54968282371107}}
 </pre></div>
 </div>
 </div>

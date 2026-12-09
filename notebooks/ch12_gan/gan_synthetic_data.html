@@ -387,14 +387,14 @@ document.write(`
 </div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">data</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="s1">&#39;../../data/sim_data_vasko - rab - sim_data.csv&#39;</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">data</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="s1">'../../data/sim_data_vasko - rab - sim_data.csv'</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
 </div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">data</span> <span class="o">=</span> <span class="n">data</span><span class="p">[</span><span class="n">data</span><span class="p">[</span><span class="s1">&#39;total&#39;</span><span class="p">]</span> <span class="o">!=</span> <span class="mi">0</span><span class="p">]</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">data</span> <span class="o">=</span> <span class="n">data</span><span class="p">[</span><span class="n">data</span><span class="p">[</span><span class="s1">'total'</span><span class="p">]</span> <span class="o">!=</span> <span class="mi">0</span><span class="p">]</span>
 </pre></div>
 </div>
 </div>
@@ -406,45 +406,45 @@ document.write(`
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Index([&#39;ind&#39;, &#39;sex&#39;, &#39;age_sim&#39;, &#39;lv_educ&#39;, &#39;empl_stat&#39;, &#39;marit_stat&#39;,
-       &#39;house_memb&#39;, &#39;chil_u_18_y&#39;, &#39;nation&#39;, &#39;religion&#39;, &#39;soc_econ_stat&#39;,
-       &#39;prof_ind&#39;, &#39;prof_stat&#39;, &#39;count_house&#39;, &#39;own_field&#39;, &#39;num_car_house&#39;,
-       &#39;own_rent_house&#39;, &#39;edu&#39;, &#39;temperam&#39;, &#39;ind_risk_sim&#39;, &#39;invest_exp_sim&#39;,
-       &#39;shares&#39;, &#39;corp_oblig&#39;, &#39;oth&#39;, &#39;inv_fund&#39;, &#39;cash&#39;, &#39;crypto&#39;, &#39;gov_bond&#39;,
-       &#39;deposits&#39;, &#39;income_sim&#39;, &#39;pers_exp_sim&#39;, &#39;house_exp_sim&#39;, &#39;taxes_sim&#39;,
-       &#39;transp_telecom_sim&#39;, &#39;hobby_sim&#39;, &#39;banking&#39;, &#39;bk_oprat&#39;, &#39;bk_dc&#39;,
-       &#39;bk_cc&#39;, &#39;bk_acc&#39;, &#39;ins_prop&#39;, &#39;ins_life&#39;, &#39;ins_casco&#39;, &#39;health_ins&#39;,
-       &#39;overdraft&#39;, &#39;cons_cred&#39;, &#39;mortgage&#39;, &#39;car_leas&#39;, &#39;pens_ins&#39;, &#39;.&#39;,
-       &#39;lv_educ.1&#39;, &#39;empl_stat.1&#39;, &#39;marit_stat.1&#39;, &#39;house_memb.1&#39;,
-       &#39;chil_u_18_y.1&#39;, &#39;nation.1&#39;, &#39;religion.1&#39;, &#39;soc_econ_stat.1&#39;,
-       &#39;prof_ind.1&#39;, &#39;prof_stat.1&#39;, &#39;count_house.1&#39;, &#39;own_field.1&#39;,
-       &#39;num_car_house.1&#39;, &#39;own_rent_house.1&#39;, &#39;edu.1&#39;, &#39;temperam.1&#39;,
-       &#39;ind_risk_sim.1&#39;, &#39;invest_exp_sim.1&#39;, &#39;shares.1&#39;, &#39;corp_oblig.1&#39;,
-       &#39;oth.1&#39;, &#39;inv_fund.1&#39;, &#39;cash.1&#39;, &#39;crypto.1&#39;, &#39;gov_bond.1&#39;, &#39;deposits.1&#39;,
-       &#39;income_sim.1&#39;, &#39;pers_exp_sim.1&#39;, &#39;house_exp_sim.1&#39;, &#39;taxes_sim.1&#39;,
-       &#39;transp_telecom_sim.1&#39;, &#39;hobby_sim.1&#39;, &#39;banking.1&#39;, &#39;bk_oprat.1&#39;,
-       &#39;bk_dc.1&#39;, &#39;bk_cc.1&#39;, &#39;bk_acc.1&#39;, &#39;ins_prop.1&#39;, &#39;ins_life.1&#39;,
-       &#39;ins_casco.1&#39;, &#39;health_ins.1&#39;, &#39;overdraft.1&#39;, &#39;cons_cred.1&#39;,
-       &#39;mortgage.1&#39;, &#39;car_leas.1&#39;, &#39;pens_ins.1&#39;, &#39;Unnamed: 96&#39;, &#39;total&#39;],
-      dtype=&#39;object&#39;)
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Index(['ind', 'sex', 'age_sim', 'lv_educ', 'empl_stat', 'marit_stat',
+       'house_memb', 'chil_u_18_y', 'nation', 'religion', 'soc_econ_stat',
+       'prof_ind', 'prof_stat', 'count_house', 'own_field', 'num_car_house',
+       'own_rent_house', 'edu', 'temperam', 'ind_risk_sim', 'invest_exp_sim',
+       'shares', 'corp_oblig', 'oth', 'inv_fund', 'cash', 'crypto', 'gov_bond',
+       'deposits', 'income_sim', 'pers_exp_sim', 'house_exp_sim', 'taxes_sim',
+       'transp_telecom_sim', 'hobby_sim', 'banking', 'bk_oprat', 'bk_dc',
+       'bk_cc', 'bk_acc', 'ins_prop', 'ins_life', 'ins_casco', 'health_ins',
+       'overdraft', 'cons_cred', 'mortgage', 'car_leas', 'pens_ins', '.',
+       'lv_educ.1', 'empl_stat.1', 'marit_stat.1', 'house_memb.1',
+       'chil_u_18_y.1', 'nation.1', 'religion.1', 'soc_econ_stat.1',
+       'prof_ind.1', 'prof_stat.1', 'count_house.1', 'own_field.1',
+       'num_car_house.1', 'own_rent_house.1', 'edu.1', 'temperam.1',
+       'ind_risk_sim.1', 'invest_exp_sim.1', 'shares.1', 'corp_oblig.1',
+       'oth.1', 'inv_fund.1', 'cash.1', 'crypto.1', 'gov_bond.1', 'deposits.1',
+       'income_sim.1', 'pers_exp_sim.1', 'house_exp_sim.1', 'taxes_sim.1',
+       'transp_telecom_sim.1', 'hobby_sim.1', 'banking.1', 'bk_oprat.1',
+       'bk_dc.1', 'bk_cc.1', 'bk_acc.1', 'ins_prop.1', 'ins_life.1',
+       'ins_casco.1', 'health_ins.1', 'overdraft.1', 'cons_cred.1',
+       'mortgage.1', 'car_leas.1', 'pens_ins.1', 'Unnamed: 96', 'total'],
+      dtype='object')
 </pre></div>
 </div>
 </div>
 </div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">data</span> <span class="o">=</span> <span class="n">data</span><span class="o">.</span><span class="n">drop</span><span class="p">([</span><span class="s1">&#39;.&#39;</span><span class="p">,</span>
-       <span class="s1">&#39;lv_educ.1&#39;</span><span class="p">,</span> <span class="s1">&#39;empl_stat.1&#39;</span><span class="p">,</span> <span class="s1">&#39;marit_stat.1&#39;</span><span class="p">,</span> <span class="s1">&#39;house_memb.1&#39;</span><span class="p">,</span>
-       <span class="s1">&#39;chil_u_18_y.1&#39;</span><span class="p">,</span> <span class="s1">&#39;nation.1&#39;</span><span class="p">,</span> <span class="s1">&#39;religion.1&#39;</span><span class="p">,</span> <span class="s1">&#39;soc_econ_stat.1&#39;</span><span class="p">,</span>
-       <span class="s1">&#39;prof_ind.1&#39;</span><span class="p">,</span> <span class="s1">&#39;prof_stat.1&#39;</span><span class="p">,</span> <span class="s1">&#39;count_house.1&#39;</span><span class="p">,</span> <span class="s1">&#39;own_field.1&#39;</span><span class="p">,</span>
-       <span class="s1">&#39;num_car_house.1&#39;</span><span class="p">,</span> <span class="s1">&#39;own_rent_house.1&#39;</span><span class="p">,</span> <span class="s1">&#39;edu.1&#39;</span><span class="p">,</span> <span class="s1">&#39;temperam.1&#39;</span><span class="p">,</span>
-       <span class="s1">&#39;ind_risk_sim.1&#39;</span><span class="p">,</span> <span class="s1">&#39;invest_exp_sim.1&#39;</span><span class="p">,</span> <span class="s1">&#39;shares.1&#39;</span><span class="p">,</span> <span class="s1">&#39;corp_oblig.1&#39;</span><span class="p">,</span>
-       <span class="s1">&#39;oth.1&#39;</span><span class="p">,</span> <span class="s1">&#39;inv_fund.1&#39;</span><span class="p">,</span> <span class="s1">&#39;cash.1&#39;</span><span class="p">,</span> <span class="s1">&#39;crypto.1&#39;</span><span class="p">,</span> <span class="s1">&#39;gov_bond.1&#39;</span><span class="p">,</span> <span class="s1">&#39;deposits.1&#39;</span><span class="p">,</span>
-       <span class="s1">&#39;income_sim.1&#39;</span><span class="p">,</span> <span class="s1">&#39;pers_exp_sim.1&#39;</span><span class="p">,</span> <span class="s1">&#39;house_exp_sim.1&#39;</span><span class="p">,</span> <span class="s1">&#39;taxes_sim.1&#39;</span><span class="p">,</span>
-       <span class="s1">&#39;transp_telecom_sim.1&#39;</span><span class="p">,</span> <span class="s1">&#39;hobby_sim.1&#39;</span><span class="p">,</span> <span class="s1">&#39;banking.1&#39;</span><span class="p">,</span> <span class="s1">&#39;bk_oprat.1&#39;</span><span class="p">,</span>
-       <span class="s1">&#39;bk_dc.1&#39;</span><span class="p">,</span> <span class="s1">&#39;bk_cc.1&#39;</span><span class="p">,</span> <span class="s1">&#39;bk_acc.1&#39;</span><span class="p">,</span> <span class="s1">&#39;ins_prop.1&#39;</span><span class="p">,</span> <span class="s1">&#39;ins_life.1&#39;</span><span class="p">,</span>
-       <span class="s1">&#39;ins_casco.1&#39;</span><span class="p">,</span> <span class="s1">&#39;health_ins.1&#39;</span><span class="p">,</span> <span class="s1">&#39;overdraft.1&#39;</span><span class="p">,</span> <span class="s1">&#39;cons_cred.1&#39;</span><span class="p">,</span>
-       <span class="s1">&#39;mortgage.1&#39;</span><span class="p">,</span> <span class="s1">&#39;car_leas.1&#39;</span><span class="p">,</span> <span class="s1">&#39;pens_ins.1&#39;</span><span class="p">,</span><span class="s1">&#39;total&#39;</span><span class="p">,</span><span class="s1">&#39;Unnamed: 96&#39;</span><span class="p">,</span><span class="s1">&#39;ind&#39;</span><span class="p">]</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">data</span> <span class="o">=</span> <span class="n">data</span><span class="o">.</span><span class="n">drop</span><span class="p">([</span><span class="s1">'.'</span><span class="p">,</span>
+       <span class="s1">'lv_educ.1'</span><span class="p">,</span> <span class="s1">'empl_stat.1'</span><span class="p">,</span> <span class="s1">'marit_stat.1'</span><span class="p">,</span> <span class="s1">'house_memb.1'</span><span class="p">,</span>
+       <span class="s1">'chil_u_18_y.1'</span><span class="p">,</span> <span class="s1">'nation.1'</span><span class="p">,</span> <span class="s1">'religion.1'</span><span class="p">,</span> <span class="s1">'soc_econ_stat.1'</span><span class="p">,</span>
+       <span class="s1">'prof_ind.1'</span><span class="p">,</span> <span class="s1">'prof_stat.1'</span><span class="p">,</span> <span class="s1">'count_house.1'</span><span class="p">,</span> <span class="s1">'own_field.1'</span><span class="p">,</span>
+       <span class="s1">'num_car_house.1'</span><span class="p">,</span> <span class="s1">'own_rent_house.1'</span><span class="p">,</span> <span class="s1">'edu.1'</span><span class="p">,</span> <span class="s1">'temperam.1'</span><span class="p">,</span>
+       <span class="s1">'ind_risk_sim.1'</span><span class="p">,</span> <span class="s1">'invest_exp_sim.1'</span><span class="p">,</span> <span class="s1">'shares.1'</span><span class="p">,</span> <span class="s1">'corp_oblig.1'</span><span class="p">,</span>
+       <span class="s1">'oth.1'</span><span class="p">,</span> <span class="s1">'inv_fund.1'</span><span class="p">,</span> <span class="s1">'cash.1'</span><span class="p">,</span> <span class="s1">'crypto.1'</span><span class="p">,</span> <span class="s1">'gov_bond.1'</span><span class="p">,</span> <span class="s1">'deposits.1'</span><span class="p">,</span>
+       <span class="s1">'income_sim.1'</span><span class="p">,</span> <span class="s1">'pers_exp_sim.1'</span><span class="p">,</span> <span class="s1">'house_exp_sim.1'</span><span class="p">,</span> <span class="s1">'taxes_sim.1'</span><span class="p">,</span>
+       <span class="s1">'transp_telecom_sim.1'</span><span class="p">,</span> <span class="s1">'hobby_sim.1'</span><span class="p">,</span> <span class="s1">'banking.1'</span><span class="p">,</span> <span class="s1">'bk_oprat.1'</span><span class="p">,</span>
+       <span class="s1">'bk_dc.1'</span><span class="p">,</span> <span class="s1">'bk_cc.1'</span><span class="p">,</span> <span class="s1">'bk_acc.1'</span><span class="p">,</span> <span class="s1">'ins_prop.1'</span><span class="p">,</span> <span class="s1">'ins_life.1'</span><span class="p">,</span>
+       <span class="s1">'ins_casco.1'</span><span class="p">,</span> <span class="s1">'health_ins.1'</span><span class="p">,</span> <span class="s1">'overdraft.1'</span><span class="p">,</span> <span class="s1">'cons_cred.1'</span><span class="p">,</span>
+       <span class="s1">'mortgage.1'</span><span class="p">,</span> <span class="s1">'car_leas.1'</span><span class="p">,</span> <span class="s1">'pens_ins.1'</span><span class="p">,</span><span class="s1">'total'</span><span class="p">,</span><span class="s1">'Unnamed: 96'</span><span class="p">,</span><span class="s1">'ind'</span><span class="p">]</span>
 <span class="p">,</span> <span class="n">axis</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
 </pre></div>
 </div>
@@ -453,7 +453,7 @@ document.write(`
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># List of columns that are NOT supposed to be integers</span>
-<span class="n">non_integer_columns</span> <span class="o">=</span> <span class="p">[</span><span class="s1">&#39;ind_risk_sim&#39;</span><span class="p">]</span>  <span class="c1"># list column names</span>
+<span class="n">non_integer_columns</span> <span class="o">=</span> <span class="p">[</span><span class="s1">'ind_risk_sim'</span><span class="p">]</span>  <span class="c1"># list column names</span>
 </pre></div>
 </div>
 </div>
@@ -462,7 +462,7 @@ document.write(`
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1">#label_encoders = {}</span>
 <span class="c1">#for column in data.columns:</span>
-<span class="c1">#    if data[column].dtype == &#39;object&#39;:  # For categorical columns</span>
+<span class="c1">#    if data[column].dtype == 'object':  # For categorical columns</span>
 <span class="c1">#        le = LabelEncoder()</span>
 <span class="c1">#        data[column] = le.fit_transform(data[column])</span>
 <span class="c1">#        label_encoders[column] = le</span>
@@ -671,9 +671,9 @@ document.write(`
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">build_generator</span><span class="p">(</span><span class="n">seed_size</span><span class="p">,</span> <span class="n">features</span><span class="p">):</span>
     <span class="n">model</span> <span class="o">=</span> <span class="n">tf</span><span class="o">.</span><span class="n">keras</span><span class="o">.</span><span class="n">Sequential</span><span class="p">([</span>
-        <span class="n">layers</span><span class="o">.</span><span class="n">Dense</span><span class="p">(</span><span class="mi">128</span><span class="p">,</span> <span class="n">activation</span><span class="o">=</span><span class="s1">&#39;relu&#39;</span><span class="p">,</span> <span class="n">input_dim</span><span class="o">=</span><span class="n">seed_size</span><span class="p">),</span>
-        <span class="n">layers</span><span class="o">.</span><span class="n">Dense</span><span class="p">(</span><span class="mi">256</span><span class="p">,</span> <span class="n">activation</span><span class="o">=</span><span class="s1">&#39;relu&#39;</span><span class="p">),</span>
-        <span class="n">layers</span><span class="o">.</span><span class="n">Dense</span><span class="p">(</span><span class="n">features</span><span class="p">,</span> <span class="n">activation</span><span class="o">=</span><span class="s1">&#39;linear&#39;</span><span class="p">)</span>  <span class="c1"># Output layer with one neuron per feature</span>
+        <span class="n">layers</span><span class="o">.</span><span class="n">Dense</span><span class="p">(</span><span class="mi">128</span><span class="p">,</span> <span class="n">activation</span><span class="o">=</span><span class="s1">'relu'</span><span class="p">,</span> <span class="n">input_dim</span><span class="o">=</span><span class="n">seed_size</span><span class="p">),</span>
+        <span class="n">layers</span><span class="o">.</span><span class="n">Dense</span><span class="p">(</span><span class="mi">256</span><span class="p">,</span> <span class="n">activation</span><span class="o">=</span><span class="s1">'relu'</span><span class="p">),</span>
+        <span class="n">layers</span><span class="o">.</span><span class="n">Dense</span><span class="p">(</span><span class="n">features</span><span class="p">,</span> <span class="n">activation</span><span class="o">=</span><span class="s1">'linear'</span><span class="p">)</span>  <span class="c1"># Output layer with one neuron per feature</span>
     <span class="p">])</span>
     <span class="k">return</span> <span class="n">model</span>
 </pre></div>
@@ -684,11 +684,11 @@ document.write(`
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">build_discriminator</span><span class="p">(</span><span class="n">features</span><span class="p">):</span>
     <span class="n">model</span> <span class="o">=</span> <span class="n">tf</span><span class="o">.</span><span class="n">keras</span><span class="o">.</span><span class="n">Sequential</span><span class="p">([</span>
-        <span class="n">layers</span><span class="o">.</span><span class="n">Dense</span><span class="p">(</span><span class="mi">256</span><span class="p">,</span> <span class="n">activation</span><span class="o">=</span><span class="s1">&#39;relu&#39;</span><span class="p">,</span> <span class="n">input_dim</span><span class="o">=</span><span class="n">features</span><span class="p">),</span>
+        <span class="n">layers</span><span class="o">.</span><span class="n">Dense</span><span class="p">(</span><span class="mi">256</span><span class="p">,</span> <span class="n">activation</span><span class="o">=</span><span class="s1">'relu'</span><span class="p">,</span> <span class="n">input_dim</span><span class="o">=</span><span class="n">features</span><span class="p">),</span>
         <span class="n">layers</span><span class="o">.</span><span class="n">Dropout</span><span class="p">(</span><span class="mf">0.3</span><span class="p">),</span>
-        <span class="n">layers</span><span class="o">.</span><span class="n">Dense</span><span class="p">(</span><span class="mi">128</span><span class="p">,</span> <span class="n">activation</span><span class="o">=</span><span class="s1">&#39;relu&#39;</span><span class="p">),</span>
+        <span class="n">layers</span><span class="o">.</span><span class="n">Dense</span><span class="p">(</span><span class="mi">128</span><span class="p">,</span> <span class="n">activation</span><span class="o">=</span><span class="s1">'relu'</span><span class="p">),</span>
         <span class="n">layers</span><span class="o">.</span><span class="n">Dropout</span><span class="p">(</span><span class="mf">0.3</span><span class="p">),</span>
-        <span class="n">layers</span><span class="o">.</span><span class="n">Dense</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="n">activation</span><span class="o">=</span><span class="s1">&#39;sigmoid&#39;</span><span class="p">)</span>  <span class="c1"># Binary classification output</span>
+        <span class="n">layers</span><span class="o">.</span><span class="n">Dense</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="n">activation</span><span class="o">=</span><span class="s1">'sigmoid'</span><span class="p">)</span>  <span class="c1"># Binary classification output</span>
     <span class="p">])</span>
     <span class="k">return</span> <span class="n">model</span>
 </pre></div>
@@ -699,7 +699,7 @@ document.write(`
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">compile_gan</span><span class="p">(</span><span class="n">generator</span><span class="p">,</span> <span class="n">discriminator</span><span class="p">,</span> <span class="n">seed_size</span><span class="p">):</span>
     <span class="c1"># Discriminator model that labels real data as 1 and fake data as 0</span>
-    <span class="n">discriminator</span><span class="o">.</span><span class="n">compile</span><span class="p">(</span><span class="n">optimizer</span><span class="o">=</span><span class="s1">&#39;adam&#39;</span><span class="p">,</span> <span class="n">loss</span><span class="o">=</span><span class="s1">&#39;binary_crossentropy&#39;</span><span class="p">,</span> <span class="n">metrics</span><span class="o">=</span><span class="p">[</span><span class="s1">&#39;accuracy&#39;</span><span class="p">])</span>
+    <span class="n">discriminator</span><span class="o">.</span><span class="n">compile</span><span class="p">(</span><span class="n">optimizer</span><span class="o">=</span><span class="s1">'adam'</span><span class="p">,</span> <span class="n">loss</span><span class="o">=</span><span class="s1">'binary_crossentropy'</span><span class="p">,</span> <span class="n">metrics</span><span class="o">=</span><span class="p">[</span><span class="s1">'accuracy'</span><span class="p">])</span>
 
     <span class="c1"># Combined model</span>
     <span class="n">discriminator</span><span class="o">.</span><span class="n">trainable</span> <span class="o">=</span> <span class="kc">False</span>  <span class="c1"># Freeze the discriminator when training the generator</span>
@@ -708,7 +708,7 @@ document.write(`
     <span class="n">gan</span> <span class="o">=</span> <span class="n">tf</span><span class="o">.</span><span class="n">keras</span><span class="o">.</span><span class="n">Model</span><span class="p">(</span><span class="n">gan_input</span><span class="p">,</span> <span class="n">gan_output</span><span class="p">)</span>
     <span class="c1"># Compile the combined model</span>
     <span class="c1"># Optionally, you can add a metric if it makes sense for your generator evaluation</span>
-    <span class="n">gan</span><span class="o">.</span><span class="n">compile</span><span class="p">(</span><span class="n">optimizer</span><span class="o">=</span><span class="s1">&#39;adam&#39;</span><span class="p">,</span> <span class="n">loss</span><span class="o">=</span><span class="s1">&#39;binary_crossentropy&#39;</span><span class="p">,</span> <span class="n">metrics</span><span class="o">=</span><span class="p">[</span><span class="s1">&#39;accuracy&#39;</span><span class="p">])</span>  <span class="c1"># Example if you decide to track accuracy</span>
+    <span class="n">gan</span><span class="o">.</span><span class="n">compile</span><span class="p">(</span><span class="n">optimizer</span><span class="o">=</span><span class="s1">'adam'</span><span class="p">,</span> <span class="n">loss</span><span class="o">=</span><span class="s1">'binary_crossentropy'</span><span class="p">,</span> <span class="n">metrics</span><span class="o">=</span><span class="p">[</span><span class="s1">'accuracy'</span><span class="p">])</span>  <span class="c1"># Example if you decide to track accuracy</span>
     
     <span class="k">return</span> <span class="n">gan</span>
 </pre></div>
@@ -755,7 +755,7 @@ document.write(`
         <span class="n">discriminator_accuracies</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">d_acc</span><span class="p">)</span>
         
         <span class="k">if</span> <span class="n">epoch</span> <span class="o">%</span> <span class="mi">100</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
-            <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Epoch: </span><span class="si">{</span><span class="n">epoch</span><span class="si">}</span><span class="s2"> </span><span class="se">\t</span><span class="s2"> Discriminator Loss/Accuracy: </span><span class="si">{</span><span class="n">d_loss</span><span class="si">}</span><span class="s2">/</span><span class="si">{</span><span class="n">d_acc</span><span class="si">}</span><span class="s2"> </span><span class="se">\t</span><span class="s2"> Generator Loss/Accuracy: </span><span class="si">{</span><span class="n">g_loss</span><span class="si">}</span><span class="s2">/</span><span class="si">{</span><span class="n">g_acc</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+            <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Epoch: </span><span class="si">{</span><span class="n">epoch</span><span class="si">}</span><span class="s2"> </span><span class="se">\t</span><span class="s2"> Discriminator Loss/Accuracy: </span><span class="si">{</span><span class="n">d_loss</span><span class="si">}</span><span class="s2">/</span><span class="si">{</span><span class="n">d_acc</span><span class="si">}</span><span class="s2"> </span><span class="se">\t</span><span class="s2"> Generator Loss/Accuracy: </span><span class="si">{</span><span class="n">g_loss</span><span class="si">}</span><span class="s2">/</span><span class="si">{</span><span class="n">g_acc</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
     
     <span class="k">return</span> <span class="n">generator_losses</span><span class="p">,</span> <span class="n">generator_accuracies</span><span class="p">,</span> <span class="n">discriminator_losses</span><span class="p">,</span> <span class="n">discriminator_accuracies</span>
 </pre></div>
@@ -780,7 +780,7 @@ document.write(`
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stderr highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>2024-06-27 22:03:29.070763: W tensorflow/compiler/xla/stream_executor/platform/default/dso_loader.cc:64] Could not load dynamic library &#39;libcuda.so.1&#39;; dlerror: libcuda.so.1: cannot open shared object file: No such file or directory
+<div class="output stderr highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>2024-06-27 22:03:29.070763: W tensorflow/compiler/xla/stream_executor/platform/default/dso_loader.cc:64] Could not load dynamic library 'libcuda.so.1'; dlerror: libcuda.so.1: cannot open shared object file: No such file or directory
 2024-06-27 22:03:29.070782: W tensorflow/compiler/xla/stream_executor/cuda/cuda_driver.cc:265] failed call to cuInit: UNKNOWN ERROR (303)
 2024-06-27 22:03:29.070797: I tensorflow/compiler/xla/stream_executor/cuda/cuda_diagnostics.cc:156] kernel driver does not appear to be running on this host (junior-TravelMate-P214-53): /proc/driver/nvidia/version does not exist
 2024-06-27 22:03:29.071003: I tensorflow/core/platform/cpu_feature_guard.cc:193] This TensorFlow binary is optimized with oneAPI Deep Neural Network Library (oneDNN) to use the following CPU instructions in performance-critical operations:  AVX2 AVX512F AVX512_VNNI FMA
@@ -10965,8 +10965,8 @@ Epoch: 9900 	 Discriminator Loss/Accuracy: 0.06762462854385376/0.953125 	 Genera
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Save the models in the recommended Keras format</span>
-<span class="n">generator</span><span class="o">.</span><span class="n">save</span><span class="p">(</span><span class="s1">&#39;../../models/generator.tf&#39;</span><span class="p">)</span>  <span class="c1"># Use &#39;.tf&#39; or &#39;.keras&#39; extension</span>
-<span class="n">discriminator</span><span class="o">.</span><span class="n">save</span><span class="p">(</span><span class="s1">&#39;../../models/discriminator.tf&#39;</span><span class="p">)</span>
+<span class="n">generator</span><span class="o">.</span><span class="n">save</span><span class="p">(</span><span class="s1">'../../models/generator.tf'</span><span class="p">)</span>  <span class="c1"># Use '.tf' or '.keras' extension</span>
+<span class="n">discriminator</span><span class="o">.</span><span class="n">save</span><span class="p">(</span><span class="s1">'../../models/discriminator.tf'</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -10984,22 +10984,22 @@ Epoch: 9900 	 Discriminator Loss/Accuracy: 0.06762462854385376/0.953125 	 Genera
 
     <span class="c1"># Plot for losses</span>
     <span class="n">plt</span><span class="o">.</span><span class="n">figure</span><span class="p">(</span><span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">10</span><span class="p">,</span> <span class="mi">5</span><span class="p">))</span>
-    <span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">epochs</span><span class="p">,</span> <span class="n">generator_losses</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s1">&#39;Generator Loss&#39;</span><span class="p">)</span>
-    <span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">epochs</span><span class="p">,</span> <span class="n">discriminator_losses</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s1">&#39;Discriminator Loss&#39;</span><span class="p">)</span>
-    <span class="n">plt</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="s1">&#39;Training Losses&#39;</span><span class="p">)</span>
-    <span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="s1">&#39;Epochs&#39;</span><span class="p">)</span>
-    <span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="s1">&#39;Loss&#39;</span><span class="p">)</span>
+    <span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">epochs</span><span class="p">,</span> <span class="n">generator_losses</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s1">'Generator Loss'</span><span class="p">)</span>
+    <span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">epochs</span><span class="p">,</span> <span class="n">discriminator_losses</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s1">'Discriminator Loss'</span><span class="p">)</span>
+    <span class="n">plt</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="s1">'Training Losses'</span><span class="p">)</span>
+    <span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="s1">'Epochs'</span><span class="p">)</span>
+    <span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="s1">'Loss'</span><span class="p">)</span>
     <span class="n">plt</span><span class="o">.</span><span class="n">legend</span><span class="p">()</span>
     <span class="n">plt</span><span class="o">.</span><span class="n">grid</span><span class="p">(</span><span class="kc">True</span><span class="p">)</span>
     <span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
 
     <span class="c1"># Plot for accuracies</span>
     <span class="n">plt</span><span class="o">.</span><span class="n">figure</span><span class="p">(</span><span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">10</span><span class="p">,</span> <span class="mi">5</span><span class="p">))</span>
-    <span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">epochs</span><span class="p">,</span> <span class="n">generator_accuracies</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s1">&#39;Generator Accuracy&#39;</span><span class="p">)</span>
-    <span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">epochs</span><span class="p">,</span> <span class="n">discriminator_accuracies</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s1">&#39;Discriminator Accuracy&#39;</span><span class="p">)</span>
-    <span class="n">plt</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="s1">&#39;Training Accuracies&#39;</span><span class="p">)</span>
-    <span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="s1">&#39;Epochs&#39;</span><span class="p">)</span>
-    <span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="s1">&#39;Accuracy&#39;</span><span class="p">)</span>
+    <span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">epochs</span><span class="p">,</span> <span class="n">generator_accuracies</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s1">'Generator Accuracy'</span><span class="p">)</span>
+    <span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">epochs</span><span class="p">,</span> <span class="n">discriminator_accuracies</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s1">'Discriminator Accuracy'</span><span class="p">)</span>
+    <span class="n">plt</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="s1">'Training Accuracies'</span><span class="p">)</span>
+    <span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="s1">'Epochs'</span><span class="p">)</span>
+    <span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="s1">'Accuracy'</span><span class="p">)</span>
     <span class="n">plt</span><span class="o">.</span><span class="n">legend</span><span class="p">()</span>
     <span class="n">plt</span><span class="o">.</span><span class="n">grid</span><span class="p">(</span><span class="kc">True</span><span class="p">)</span>
     <span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
@@ -11021,8 +11021,8 @@ Epoch: 9900 	 Discriminator Loss/Accuracy: 0.06762462854385376/0.953125 	 Genera
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Load the models without their compile configurations</span>
-<span class="n">generator</span> <span class="o">=</span> <span class="n">load_model</span><span class="p">(</span><span class="s1">&#39;../../models/generator.tf&#39;</span><span class="p">)</span>
-<span class="n">discriminator</span> <span class="o">=</span> <span class="n">load_model</span><span class="p">(</span><span class="s1">&#39;../../models/discriminator.tf&#39;</span><span class="p">)</span>
+<span class="n">generator</span> <span class="o">=</span> <span class="n">load_model</span><span class="p">(</span><span class="s1">'../../models/generator.tf'</span><span class="p">)</span>
+<span class="n">discriminator</span> <span class="o">=</span> <span class="n">load_model</span><span class="p">(</span><span class="s1">'../../models/discriminator.tf'</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -11035,7 +11035,7 @@ Epoch: 9900 	 Discriminator Loss/Accuracy: 0.06762462854385376/0.953125 	 Genera
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Manually compile the discriminator for further training or evaluation</span>
-<span class="n">discriminator</span><span class="o">.</span><span class="n">compile</span><span class="p">(</span><span class="n">optimizer</span><span class="o">=</span><span class="s1">&#39;adam&#39;</span><span class="p">,</span> <span class="n">loss</span><span class="o">=</span><span class="s1">&#39;binary_crossentropy&#39;</span><span class="p">,</span> <span class="n">metrics</span><span class="o">=</span><span class="p">[</span><span class="s1">&#39;accuracy&#39;</span><span class="p">])</span>
+<span class="n">discriminator</span><span class="o">.</span><span class="n">compile</span><span class="p">(</span><span class="n">optimizer</span><span class="o">=</span><span class="s1">'adam'</span><span class="p">,</span> <span class="n">loss</span><span class="o">=</span><span class="s1">'binary_crossentropy'</span><span class="p">,</span> <span class="n">metrics</span><span class="o">=</span><span class="p">[</span><span class="s1">'accuracy'</span><span class="p">])</span>
 </pre></div>
 </div>
 </div>
@@ -11057,7 +11057,7 @@ Epoch: 9900 	 Discriminator Loss/Accuracy: 0.06762462854385376/0.953125 	 Genera
         <span class="n">valid_data</span> <span class="o">=</span> <span class="n">new_generated_data</span><span class="p">[</span><span class="n">valid_mask</span><span class="p">]</span>
         <span class="n">valid_generated_data</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">vstack</span><span class="p">([</span><span class="n">valid_generated_data</span><span class="p">,</span> <span class="n">valid_data</span><span class="p">])</span>
 
-        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Generated </span><span class="si">{</span><span class="n">new_generated_data</span><span class="o">.</span><span class="n">shape</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="si">}</span><span class="s2"> records, accepted </span><span class="si">{</span><span class="n">valid_data</span><span class="o">.</span><span class="n">shape</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="si">}</span><span class="s2"> records.&quot;</span><span class="p">)</span>
+        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Generated </span><span class="si">{</span><span class="n">new_generated_data</span><span class="o">.</span><span class="n">shape</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="si">}</span><span class="s2"> records, accepted </span><span class="si">{</span><span class="n">valid_data</span><span class="o">.</span><span class="n">shape</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="si">}</span><span class="s2"> records."</span><span class="p">)</span>
 
     <span class="k">return</span> <span class="n">valid_generated_data</span><span class="p">[:</span><span class="n">num_samples</span><span class="p">]</span>
 </pre></div>
@@ -11077,7 +11077,7 @@ Epoch: 9900 	 Discriminator Loss/Accuracy: 0.06762462854385376/0.953125 	 Genera
 <span class="c1">#num_samples = 15000</span>
 <span class="c1">#seed_size = 100  # This should match the input size of your generator</span>
 
-<span class="c1"># Assuming &#39;generator&#39; is already trained and available</span>
+<span class="c1"># Assuming 'generator' is already trained and available</span>
 <span class="c1">#generated_data = generate_valid_data(generator, seed_size, num_samples, real_data_min, real_data_max)</span>
 
 
@@ -11149,7 +11149,7 @@ Epoch: 9900 	 Discriminator Loss/Accuracy: 0.06762462854385376/0.953125 	 Genera
 <span class="c1"># Compute cosine similarity</span>
 <span class="n">cosine_sim</span> <span class="o">=</span> <span class="n">cosine_similarity</span><span class="p">([</span><span class="n">mean_vector1</span><span class="p">],</span> <span class="p">[</span><span class="n">mean_vector2</span><span class="p">])</span>
 
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Cosine similarity between the two datasets: </span><span class="si">{</span><span class="n">cosine_sim</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">0</span><span class="p">]</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Cosine similarity between the two datasets: </span><span class="si">{</span><span class="n">cosine_sim</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">0</span><span class="p">]</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -11168,7 +11168,7 @@ Epoch: 9900 	 Discriminator Loss/Accuracy: 0.06762462854385376/0.953125 	 Genera
 <span class="c1"># Compute cosine similarity</span>
 <span class="n">cosine_sim</span> <span class="o">=</span> <span class="n">cosine_similarity</span><span class="p">([</span><span class="n">mean_vector1</span><span class="p">],</span> <span class="p">[</span><span class="n">mean_vector2</span><span class="p">])</span>
 
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Cosine similarity between the two datasets: </span><span class="si">{</span><span class="n">cosine_sim</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">0</span><span class="p">]</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Cosine similarity between the two datasets: </span><span class="si">{</span><span class="n">cosine_sim</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">0</span><span class="p">]</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -11176,9 +11176,9 @@ Epoch: 9900 	 Discriminator Loss/Accuracy: 0.06762462854385376/0.953125 	 Genera
 <div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Cosine similarity between the two datasets: 0.9917135244748599
 </pre></div>
 </div>
-<div class="output stderr highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>/home/junior/anaconda3/lib/python3.9/site-packages/numpy/core/fromnumeric.py:3502: FutureWarning: The default value of numeric_only in DataFrame.mean is deprecated. In a future version, it will default to False. In addition, specifying &#39;numeric_only=None&#39; is deprecated. Select only valid columns or specify the value of numeric_only to silence this warning.
+<div class="output stderr highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>/home/junior/anaconda3/lib/python3.9/site-packages/numpy/core/fromnumeric.py:3502: FutureWarning: The default value of numeric_only in DataFrame.mean is deprecated. In a future version, it will default to False. In addition, specifying 'numeric_only=None' is deprecated. Select only valid columns or specify the value of numeric_only to silence this warning.
   return mean(axis=axis, dtype=dtype, out=out, **kwargs)
-/home/junior/anaconda3/lib/python3.9/site-packages/numpy/core/fromnumeric.py:3502: FutureWarning: The default value of numeric_only in DataFrame.mean is deprecated. In a future version, it will default to False. In addition, specifying &#39;numeric_only=None&#39; is deprecated. Select only valid columns or specify the value of numeric_only to silence this warning.
+/home/junior/anaconda3/lib/python3.9/site-packages/numpy/core/fromnumeric.py:3502: FutureWarning: The default value of numeric_only in DataFrame.mean is deprecated. In a future version, it will default to False. In addition, specifying 'numeric_only=None' is deprecated. Select only valid columns or specify the value of numeric_only to silence this warning.
   return mean(axis=axis, dtype=dtype, out=out, **kwargs)
 </pre></div>
 </div>
@@ -11199,7 +11199,7 @@ Epoch: 9900 	 Discriminator Loss/Accuracy: 0.06762462854385376/0.953125 	 Genera
     <span class="n">cosine_sim</span> <span class="o">=</span> <span class="n">cosine_similarity</span><span class="p">([</span><span class="n">mean_vector1</span><span class="o">.</span><span class="n">values</span><span class="p">],</span> <span class="p">[</span><span class="n">mean_vector2</span><span class="o">.</span><span class="n">values</span><span class="p">])</span>
     
     <span class="c1"># Print cosine similarity</span>
-    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Cosine similarity between the two datasets for selected features: </span><span class="si">{</span><span class="n">cosine_sim</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">0</span><span class="p">]</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Cosine similarity between the two datasets for selected features: </span><span class="si">{</span><span class="n">cosine_sim</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">0</span><span class="p">]</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -11314,12 +11314,12 @@ Epoch: 9900 	 Discriminator Loss/Accuracy: 0.06762462854385376/0.953125 	 Genera
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Example usage</span>
 <span class="n">feature_list</span> <span class="o">=</span> <span class="p">[</span>
-    <span class="s1">&#39;age_sim&#39;</span><span class="p">,</span> <span class="s1">&#39;lv_educ&#39;</span><span class="p">,</span> <span class="s1">&#39;empl_stat&#39;</span><span class="p">,</span> <span class="s1">&#39;marit_stat&#39;</span><span class="p">,</span> <span class="s1">&#39;house_memb&#39;</span><span class="p">,</span> <span class="s1">&#39;chil_u_18_y&#39;</span><span class="p">,</span> <span class="s1">&#39;religion&#39;</span><span class="p">,</span> <span class="s1">&#39;soc_econ_stat&#39;</span><span class="p">,</span> <span class="s1">&#39;prof_ind&#39;</span><span class="p">,</span> <span class="s1">&#39;prof_stat&#39;</span><span class="p">]</span><span class="c1">#, </span>
-    <span class="c1">#&#39;count_house&#39;, &#39;own_field&#39;, &#39;num_car_house&#39;, &#39;own_rent_house&#39;]#, &#39;edu&#39;, </span>
-    <span class="c1">#&#39;temperam&#39;, &#39;ind_risk_sim&#39;]#, </span>
-    <span class="c1">#&#39;invest_exp_sim&#39;,&#39;shares&#39;, &#39;gov_bond&#39;, &#39;deposits&#39;]#,</span>
-    <span class="c1">#&#39;income_sim&#39;, &#39;pers_exp_sim&#39;, &#39;house_exp_sim&#39;, &#39;taxes_sim&#39;,&#39;transp_telecom_sim&#39;, &#39;hobby_sim&#39;]#, &#39;banking&#39;,</span>
-    <span class="c1">#&#39;bk_oprat&#39;, &#39;bk_dc&#39;,&#39;bk_cc&#39;, &#39;bk_acc&#39;, &#39;ins_casco&#39;, &#39;overdraft&#39;, &#39;cons_cred&#39;, &#39;car_leas&#39;]  # Specify feature names you are interested in</span>
+    <span class="s1">'age_sim'</span><span class="p">,</span> <span class="s1">'lv_educ'</span><span class="p">,</span> <span class="s1">'empl_stat'</span><span class="p">,</span> <span class="s1">'marit_stat'</span><span class="p">,</span> <span class="s1">'house_memb'</span><span class="p">,</span> <span class="s1">'chil_u_18_y'</span><span class="p">,</span> <span class="s1">'religion'</span><span class="p">,</span> <span class="s1">'soc_econ_stat'</span><span class="p">,</span> <span class="s1">'prof_ind'</span><span class="p">,</span> <span class="s1">'prof_stat'</span><span class="p">]</span><span class="c1">#, </span>
+    <span class="c1">#'count_house', 'own_field', 'num_car_house', 'own_rent_house']#, 'edu', </span>
+    <span class="c1">#'temperam', 'ind_risk_sim']#, </span>
+    <span class="c1">#'invest_exp_sim','shares', 'gov_bond', 'deposits']#,</span>
+    <span class="c1">#'income_sim', 'pers_exp_sim', 'house_exp_sim', 'taxes_sim','transp_telecom_sim', 'hobby_sim']#, 'banking',</span>
+    <span class="c1">#'bk_oprat', 'bk_dc','bk_cc', 'bk_acc', 'ins_casco', 'overdraft', 'cons_cred', 'car_leas']  # Specify feature names you are interested in</span>
     
 <span class="n">cosine_similarity_result</span> <span class="o">=</span> <span class="n">calculate_cosine_similarity</span><span class="p">(</span><span class="n">data</span><span class="p">,</span> <span class="n">rounded_df</span><span class="p">,</span> <span class="n">feature_list</span><span class="p">)</span>
 
@@ -11873,7 +11873,7 @@ Epoch: 9900 	 Discriminator Loss/Accuracy: 0.06762462854385376/0.953125 	 Genera
 <span class="n">cleaned_df</span> <span class="o">=</span> <span class="n">generated_df</span><span class="p">[</span><span class="o">~</span><span class="n">clipped_rows</span><span class="p">]</span>
 
 <span class="c1"># Apply winsorization based on the original min/max values</span>
-<span class="c1"># Here, you might replace values outside the original data&#39;s range with the min/max values</span>
+<span class="c1"># Here, you might replace values outside the original data's range with the min/max values</span>
 <span class="c1">#winsorized_data = np.clip(generated_data, min_values, max_values)</span>
 
 <span class="c1">#for column, le in label_encoders.items():</span>
@@ -11904,7 +11904,7 @@ Epoch: 9900 	 Discriminator Loss/Accuracy: 0.06762462854385376/0.953125 	 Genera
 </div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">rounded_df</span><span class="o">.</span><span class="n">head</span><span class="p">()</span> <span class="c1">#= rounded_df.drop(&#39;ind&#39;, axis=1)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">rounded_df</span><span class="o">.</span><span class="n">head</span><span class="p">()</span> <span class="c1">#= rounded_df.drop('ind', axis=1)</span>
 </pre></div>
 </div>
 </div>
@@ -12081,7 +12081,7 @@ Epoch: 9900 	 Discriminator Loss/Accuracy: 0.06762462854385376/0.953125 	 Genera
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">sklearn.cluster</span><span class="w"> </span><span class="kn">import</span> <span class="n">KMeans</span>
 
 <span class="k">def</span><span class="w"> </span><span class="nf">cluster_data</span><span class="p">(</span><span class="n">data</span><span class="p">,</span> <span class="n">n_clusters</span><span class="o">=</span><span class="mi">3</span><span class="p">):</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    Applies K-means clustering to the given dataset.</span>
 
 <span class="sd">    Args:</span>
@@ -12090,10 +12090,10 @@ Epoch: 9900 	 Discriminator Loss/Accuracy: 0.06762462854385376/0.953125 	 Genera
 
 <span class="sd">    Returns:</span>
 <span class="sd">    - labels (numpy.array): Cluster labels for each row in the dataset.</span>
-<span class="sd">    &quot;&quot;&quot;</span>
+<span class="sd">    """</span>
     <span class="n">kmeans</span> <span class="o">=</span> <span class="n">KMeans</span><span class="p">(</span><span class="n">n_clusters</span><span class="o">=</span><span class="n">n_clusters</span><span class="p">,</span> <span class="n">random_state</span><span class="o">=</span><span class="mi">42</span><span class="p">)</span>
     <span class="n">labels</span> <span class="o">=</span> <span class="n">kmeans</span><span class="o">.</span><span class="n">fit_predict</span><span class="p">(</span><span class="n">data</span><span class="p">)</span>
-    <span class="n">data</span><span class="p">[</span><span class="s1">&#39;Cluster&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="n">clusters</span>
+    <span class="n">data</span><span class="p">[</span><span class="s1">'Cluster'</span><span class="p">]</span> <span class="o">=</span> <span class="n">clusters</span>
     <span class="k">return</span> <span class="n">data</span><span class="p">,</span> <span class="n">clusters</span><span class="p">,</span> <span class="n">labels</span>
 
 <span class="c1"># Assuming real_data and generated_data are your datasets</span>
@@ -12111,7 +12111,7 @@ Epoch: 9900 	 Discriminator Loss/Accuracy: 0.06762462854385376/0.953125 	 Genera
 <span class="ne">---&gt; </span><span class="mi">20</span> <span class="n">real_data</span><span class="p">,</span> <span class="n">real_clusters</span> <span class="o">=</span> <span class="n">add_cluster_labels</span><span class="p">(</span><span class="n">real_data</span><span class="p">,</span> <span class="n">num_clusters</span><span class="o">=</span><span class="mi">3</span><span class="p">)</span>
 <span class="g g-Whitespace">     </span><span class="mi">21</span> <span class="n">generated_data</span><span class="p">,</span> <span class="n">generated_clusters</span> <span class="o">=</span> <span class="n">add_cluster_labels</span><span class="p">(</span><span class="n">generated_data</span><span class="p">,</span> <span class="n">num_clusters</span><span class="o">=</span><span class="mi">3</span><span class="p">)</span>
 
-<span class="ne">NameError</span>: name &#39;add_cluster_labels&#39; is not defined
+<span class="ne">NameError</span>: name 'add_cluster_labels' is not defined
 </pre></div>
 </div>
 </div>
@@ -12123,7 +12123,7 @@ Epoch: 9900 	 Discriminator Loss/Accuracy: 0.06762462854385376/0.953125 	 Genera
 <span class="kn">from</span><span class="w"> </span><span class="nn">sklearn.cluster</span><span class="w"> </span><span class="kn">import</span> <span class="n">KMeans</span>
 
 <span class="k">def</span><span class="w"> </span><span class="nf">cluster_data</span><span class="p">(</span><span class="n">data</span><span class="p">,</span> <span class="n">n_clusters</span><span class="o">=</span><span class="mi">3</span><span class="p">):</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    Applies K-means clustering to the given dataset.</span>
 
 <span class="sd">    Args:</span>
@@ -12134,14 +12134,14 @@ Epoch: 9900 	 Discriminator Loss/Accuracy: 0.06762462854385376/0.953125 	 Genera
 <span class="sd">    - data (pandas.DataFrame): Dataset with cluster labels added.</span>
 <span class="sd">    - kmeans (KMeans): Fitted KMeans model.</span>
 <span class="sd">    - labels (numpy.array): Cluster labels for each row in the dataset.</span>
-<span class="sd">    &quot;&quot;&quot;</span>
+<span class="sd">    """</span>
     <span class="n">kmeans</span> <span class="o">=</span> <span class="n">KMeans</span><span class="p">(</span><span class="n">n_clusters</span><span class="o">=</span><span class="n">n_clusters</span><span class="p">,</span> <span class="n">random_state</span><span class="o">=</span><span class="mi">42</span><span class="p">)</span>
     <span class="n">labels</span> <span class="o">=</span> <span class="n">kmeans</span><span class="o">.</span><span class="n">fit_predict</span><span class="p">(</span><span class="n">data</span><span class="p">)</span>
-    <span class="n">data</span><span class="p">[</span><span class="s1">&#39;Cluster&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="n">labels</span>
+    <span class="n">data</span><span class="p">[</span><span class="s1">'Cluster'</span><span class="p">]</span> <span class="o">=</span> <span class="n">labels</span>
     <span class="k">return</span> <span class="n">data</span><span class="p">,</span> <span class="n">kmeans</span><span class="p">,</span> <span class="n">labels</span>
 
 <span class="k">def</span><span class="w"> </span><span class="nf">plot_scree</span><span class="p">(</span><span class="n">data</span><span class="p">,</span> <span class="n">max_clusters</span><span class="o">=</span><span class="mi">10</span><span class="p">):</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    Creates a scree plot for a range of number of clusters.</span>
 
 <span class="sd">    Args:</span>
@@ -12150,7 +12150,7 @@ Epoch: 9900 	 Discriminator Loss/Accuracy: 0.06762462854385376/0.953125 	 Genera
 
 <span class="sd">    Returns:</span>
 <span class="sd">    - None</span>
-<span class="sd">    &quot;&quot;&quot;</span>
+<span class="sd">    """</span>
     <span class="n">inertias</span> <span class="o">=</span> <span class="p">[]</span>
     <span class="n">cluster_range</span> <span class="o">=</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="n">max_clusters</span> <span class="o">+</span> <span class="mi">1</span><span class="p">)</span>
     
@@ -12160,10 +12160,10 @@ Epoch: 9900 	 Discriminator Loss/Accuracy: 0.06762462854385376/0.953125 	 Genera
         <span class="n">inertias</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">kmeans</span><span class="o">.</span><span class="n">inertia_</span><span class="p">)</span>
     
     <span class="n">plt</span><span class="o">.</span><span class="n">figure</span><span class="p">(</span><span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">10</span><span class="p">,</span> <span class="mi">6</span><span class="p">))</span>
-    <span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">cluster_range</span><span class="p">,</span> <span class="n">inertias</span><span class="p">,</span> <span class="n">marker</span><span class="o">=</span><span class="s1">&#39;o&#39;</span><span class="p">)</span>
-    <span class="n">plt</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="s1">&#39;Scree Plot&#39;</span><span class="p">)</span>
-    <span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="s1">&#39;Number of Clusters&#39;</span><span class="p">)</span>
-    <span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="s1">&#39;Inertia&#39;</span><span class="p">)</span>
+    <span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">cluster_range</span><span class="p">,</span> <span class="n">inertias</span><span class="p">,</span> <span class="n">marker</span><span class="o">=</span><span class="s1">'o'</span><span class="p">)</span>
+    <span class="n">plt</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="s1">'Scree Plot'</span><span class="p">)</span>
+    <span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="s1">'Number of Clusters'</span><span class="p">)</span>
+    <span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="s1">'Inertia'</span><span class="p">)</span>
     <span class="n">plt</span><span class="o">.</span><span class="n">xticks</span><span class="p">(</span><span class="n">cluster_range</span><span class="p">)</span>
     <span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
 
@@ -12184,7 +12184,7 @@ Epoch: 9900 	 Discriminator Loss/Accuracy: 0.06762462854385376/0.953125 	 Genera
 <span class="nn">/tmp/ipykernel_384613/3409937452.py</span> in <span class="ni">cluster_data</span><span class="nt">(data, n_clusters)</span>
 <span class="g g-Whitespace">     </span><span class="mi">18</span>     <span class="n">kmeans</span> <span class="o">=</span> <span class="n">KMeans</span><span class="p">(</span><span class="n">n_clusters</span><span class="o">=</span><span class="n">n_clusters</span><span class="p">,</span> <span class="n">random_state</span><span class="o">=</span><span class="mi">42</span><span class="p">)</span>
 <span class="g g-Whitespace">     </span><span class="mi">19</span>     <span class="n">labels</span> <span class="o">=</span> <span class="n">kmeans</span><span class="o">.</span><span class="n">fit_predict</span><span class="p">(</span><span class="n">data</span><span class="p">)</span>
-<span class="ne">---&gt; </span><span class="mi">20</span>     <span class="n">data</span><span class="p">[</span><span class="s1">&#39;Cluster&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="n">labels</span>
+<span class="ne">---&gt; </span><span class="mi">20</span>     <span class="n">data</span><span class="p">[</span><span class="s1">'Cluster'</span><span class="p">]</span> <span class="o">=</span> <span class="n">labels</span>
 <span class="g g-Whitespace">     </span><span class="mi">21</span>     <span class="k">return</span> <span class="n">data</span><span class="p">,</span> <span class="n">kmeans</span><span class="p">,</span> <span class="n">labels</span>
 <span class="g g-Whitespace">     </span><span class="mi">22</span> 
 
@@ -12196,10 +12196,10 @@ Epoch: 9900 	 Discriminator Loss/Accuracy: 0.06762462854385376/0.953125 	 Genera
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Plot scree plot for real_data</span>
-<span class="n">plot_scree</span><span class="p">(</span><span class="n">data</span><span class="o">.</span><span class="n">drop</span><span class="p">(</span><span class="n">columns</span><span class="o">=</span><span class="p">[</span><span class="s1">&#39;Cluster&#39;</span><span class="p">]),</span> <span class="n">max_clusters</span><span class="o">=</span><span class="mi">10</span><span class="p">)</span>
+<span class="n">plot_scree</span><span class="p">(</span><span class="n">data</span><span class="o">.</span><span class="n">drop</span><span class="p">(</span><span class="n">columns</span><span class="o">=</span><span class="p">[</span><span class="s1">'Cluster'</span><span class="p">]),</span> <span class="n">max_clusters</span><span class="o">=</span><span class="mi">10</span><span class="p">)</span>
 
 <span class="c1"># Plot scree plot for generated_data</span>
-<span class="n">plot_scree</span><span class="p">(</span><span class="n">generated_data</span><span class="o">.</span><span class="n">drop</span><span class="p">(</span><span class="n">columns</span><span class="o">=</span><span class="p">[</span><span class="s1">&#39;Cluster&#39;</span><span class="p">]),</span> <span class="n">max_clusters</span><span class="o">=</span><span class="mi">10</span><span class="p">)</span>
+<span class="n">plot_scree</span><span class="p">(</span><span class="n">generated_data</span><span class="o">.</span><span class="n">drop</span><span class="p">(</span><span class="n">columns</span><span class="o">=</span><span class="p">[</span><span class="s1">'Cluster'</span><span class="p">]),</span> <span class="n">max_clusters</span><span class="o">=</span><span class="mi">10</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -12210,9 +12210,9 @@ Epoch: 9900 	 Discriminator Loss/Accuracy: 0.06762462854385376/0.953125 	 Genera
 <span class="o">/</span><span class="n">tmp</span><span class="o">/</span><span class="n">ipykernel_384613</span><span class="o">/</span><span class="mf">371354143.</span><span class="n">py</span> <span class="ow">in</span> <span class="o">&lt;</span><span class="n">module</span><span class="o">&gt;</span>
 <span class="g g-Whitespace">      </span><span class="mi">3</span> 
 <span class="g g-Whitespace">      </span><span class="mi">4</span> <span class="c1"># Plot scree plot for generated_data</span>
-<span class="ne">----&gt; </span><span class="mi">5</span> <span class="n">plot_scree</span><span class="p">(</span><span class="n">generated_data</span><span class="o">.</span><span class="n">drop</span><span class="p">(</span><span class="n">columns</span><span class="o">=</span><span class="p">[</span><span class="s1">&#39;Cluster&#39;</span><span class="p">]),</span> <span class="n">max_clusters</span><span class="o">=</span><span class="mi">10</span><span class="p">)</span>
+<span class="ne">----&gt; </span><span class="mi">5</span> <span class="n">plot_scree</span><span class="p">(</span><span class="n">generated_data</span><span class="o">.</span><span class="n">drop</span><span class="p">(</span><span class="n">columns</span><span class="o">=</span><span class="p">[</span><span class="s1">'Cluster'</span><span class="p">]),</span> <span class="n">max_clusters</span><span class="o">=</span><span class="mi">10</span><span class="p">)</span>
 
-<span class="ne">AttributeError</span>: &#39;numpy.ndarray&#39; object has no attribute &#39;drop&#39;
+<span class="ne">AttributeError</span>: 'numpy.ndarray' object has no attribute 'drop'
 </pre></div>
 </div>
 </div>
@@ -12235,34 +12235,34 @@ Epoch: 9900 	 Discriminator Loss/Accuracy: 0.06762462854385376/0.953125 	 Genera
     <span class="n">silhouette_real</span> <span class="o">=</span> <span class="n">silhouette_score</span><span class="p">(</span><span class="n">real_data</span><span class="p">,</span> <span class="n">real_labels</span><span class="p">)</span>
     <span class="n">silhouette_generated</span> <span class="o">=</span> <span class="n">silhouette_score</span><span class="p">(</span><span class="n">generated_data</span><span class="p">,</span> <span class="n">generated_labels</span><span class="p">)</span>
 
-    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Silhouette Score for Real Data: </span><span class="si">{</span><span class="n">silhouette_real</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
-    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Silhouette Score for Generated Data: </span><span class="si">{</span><span class="n">silhouette_generated</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Silhouette Score for Real Data: </span><span class="si">{</span><span class="n">silhouette_real</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Silhouette Score for Generated Data: </span><span class="si">{</span><span class="n">silhouette_generated</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 
     <span class="c1"># Analyze cluster distribution</span>
-    <span class="n">real_cluster_counts</span> <span class="o">=</span> <span class="n">real_data</span><span class="p">[</span><span class="s1">&#39;Cluster&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">value_counts</span><span class="p">()</span><span class="o">.</span><span class="n">sort_index</span><span class="p">()</span>
-    <span class="n">generated_cluster_counts</span> <span class="o">=</span> <span class="n">generated_data</span><span class="p">[</span><span class="s1">&#39;Cluster&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">value_counts</span><span class="p">()</span><span class="o">.</span><span class="n">sort_index</span><span class="p">()</span>
+    <span class="n">real_cluster_counts</span> <span class="o">=</span> <span class="n">real_data</span><span class="p">[</span><span class="s1">'Cluster'</span><span class="p">]</span><span class="o">.</span><span class="n">value_counts</span><span class="p">()</span><span class="o">.</span><span class="n">sort_index</span><span class="p">()</span>
+    <span class="n">generated_cluster_counts</span> <span class="o">=</span> <span class="n">generated_data</span><span class="p">[</span><span class="s1">'Cluster'</span><span class="p">]</span><span class="o">.</span><span class="n">value_counts</span><span class="p">()</span><span class="o">.</span><span class="n">sort_index</span><span class="p">()</span>
 
     <span class="c1"># Calculate and display relative differences in cluster counts</span>
     <span class="n">cluster_comparison</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">({</span>
-        <span class="s1">&#39;Real&#39;</span><span class="p">:</span> <span class="n">real_cluster_counts</span><span class="p">,</span>
-        <span class="s1">&#39;Generated&#39;</span><span class="p">:</span> <span class="n">generated_cluster_counts</span><span class="p">,</span>
-        <span class="s1">&#39;Difference (%)&#39;</span><span class="p">:</span> <span class="p">((</span><span class="n">generated_cluster_counts</span> <span class="o">-</span> <span class="n">real_cluster_counts</span><span class="p">)</span> <span class="o">/</span> <span class="n">real_cluster_counts</span> <span class="o">*</span> <span class="mi">100</span><span class="p">)</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">2</span><span class="p">)</span>
+        <span class="s1">'Real'</span><span class="p">:</span> <span class="n">real_cluster_counts</span><span class="p">,</span>
+        <span class="s1">'Generated'</span><span class="p">:</span> <span class="n">generated_cluster_counts</span><span class="p">,</span>
+        <span class="s1">'Difference (%)'</span><span class="p">:</span> <span class="p">((</span><span class="n">generated_cluster_counts</span> <span class="o">-</span> <span class="n">real_cluster_counts</span><span class="p">)</span> <span class="o">/</span> <span class="n">real_cluster_counts</span> <span class="o">*</span> <span class="mi">100</span><span class="p">)</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">2</span><span class="p">)</span>
     <span class="p">})</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Cluster Count Comparison:</span><span class="se">\n</span><span class="s2">&quot;</span><span class="p">,</span> <span class="n">cluster_comparison</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Cluster Count Comparison:</span><span class="se">\n</span><span class="s2">"</span><span class="p">,</span> <span class="n">cluster_comparison</span><span class="p">)</span>
 
     <span class="c1"># Detailed statistical comparison for each cluster</span>
     <span class="k">for</span> <span class="n">cluster</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="nb">max</span><span class="p">(</span><span class="n">real_labels</span><span class="p">)</span> <span class="o">+</span> <span class="mi">1</span><span class="p">):</span>
-        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="se">\n</span><span class="s2">--- Cluster </span><span class="si">{</span><span class="n">cluster</span><span class="si">}</span><span class="s2"> ---&quot;</span><span class="p">)</span>
-        <span class="n">real_cluster_data</span> <span class="o">=</span> <span class="n">real_data</span><span class="p">[</span><span class="n">real_data</span><span class="p">[</span><span class="s1">&#39;Cluster&#39;</span><span class="p">]</span> <span class="o">==</span> <span class="n">cluster</span><span class="p">]</span><span class="o">.</span><span class="n">describe</span><span class="p">()</span>
-        <span class="n">generated_cluster_data</span> <span class="o">=</span> <span class="n">generated_data</span><span class="p">[</span><span class="n">generated_data</span><span class="p">[</span><span class="s1">&#39;Cluster&#39;</span><span class="p">]</span> <span class="o">==</span> <span class="n">cluster</span><span class="p">]</span><span class="o">.</span><span class="n">describe</span><span class="p">()</span>
+        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="se">\n</span><span class="s2">--- Cluster </span><span class="si">{</span><span class="n">cluster</span><span class="si">}</span><span class="s2"> ---"</span><span class="p">)</span>
+        <span class="n">real_cluster_data</span> <span class="o">=</span> <span class="n">real_data</span><span class="p">[</span><span class="n">real_data</span><span class="p">[</span><span class="s1">'Cluster'</span><span class="p">]</span> <span class="o">==</span> <span class="n">cluster</span><span class="p">]</span><span class="o">.</span><span class="n">describe</span><span class="p">()</span>
+        <span class="n">generated_cluster_data</span> <span class="o">=</span> <span class="n">generated_data</span><span class="p">[</span><span class="n">generated_data</span><span class="p">[</span><span class="s1">'Cluster'</span><span class="p">]</span> <span class="o">==</span> <span class="n">cluster</span><span class="p">]</span><span class="o">.</span><span class="n">describe</span><span class="p">()</span>
         
         <span class="c1"># Calculate percentage differences for mean values</span>
         <span class="n">comparison</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">({</span>
-            <span class="s1">&#39;Real Mean&#39;</span><span class="p">:</span> <span class="n">real_cluster_data</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s1">&#39;mean&#39;</span><span class="p">],</span>
-            <span class="s1">&#39;Generated Mean&#39;</span><span class="p">:</span> <span class="n">generated_cluster_data</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s1">&#39;mean&#39;</span><span class="p">],</span>
-            <span class="s1">&#39;Difference (%)&#39;</span><span class="p">:</span> <span class="p">((</span><span class="n">generated_cluster_data</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s1">&#39;mean&#39;</span><span class="p">]</span> <span class="o">-</span> <span class="n">real_cluster_data</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s1">&#39;mean&#39;</span><span class="p">])</span> <span class="o">/</span> <span class="n">real_cluster_data</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s1">&#39;mean&#39;</span><span class="p">]</span> <span class="o">*</span> <span class="mi">100</span><span class="p">)</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">2</span><span class="p">)</span>
+            <span class="s1">'Real Mean'</span><span class="p">:</span> <span class="n">real_cluster_data</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s1">'mean'</span><span class="p">],</span>
+            <span class="s1">'Generated Mean'</span><span class="p">:</span> <span class="n">generated_cluster_data</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s1">'mean'</span><span class="p">],</span>
+            <span class="s1">'Difference (%)'</span><span class="p">:</span> <span class="p">((</span><span class="n">generated_cluster_data</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s1">'mean'</span><span class="p">]</span> <span class="o">-</span> <span class="n">real_cluster_data</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s1">'mean'</span><span class="p">])</span> <span class="o">/</span> <span class="n">real_cluster_data</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s1">'mean'</span><span class="p">]</span> <span class="o">*</span> <span class="mi">100</span><span class="p">)</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">2</span><span class="p">)</span>
         <span class="p">})</span>
-        <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Mean Value Comparison:</span><span class="se">\n</span><span class="s2">&quot;</span><span class="p">,</span> <span class="n">comparison</span><span class="p">)</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">"Mean Value Comparison:</span><span class="se">\n</span><span class="s2">"</span><span class="p">,</span> <span class="n">comparison</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -12293,7 +12293,7 @@ Silhouette Score for Generated Data: 0.5539153615268803
 
 <span class="nn">pandas/_libs/hashtable_class_helper.pxi</span> in <span class="ni">pandas._libs.hashtable.PyObjectHashTable.get_item</span><span class="nt">()</span>
 
-<span class="ne">KeyError</span>: &#39;Cluster&#39;
+<span class="ne">KeyError</span>: 'Cluster'
 
 <span class="n">The</span> <span class="n">above</span> <span class="n">exception</span> <span class="n">was</span> <span class="n">the</span> <span class="n">direct</span> <span class="n">cause</span> <span class="n">of</span> <span class="n">the</span> <span class="n">following</span> <span class="n">exception</span><span class="p">:</span>
 
@@ -12304,8 +12304,8 @@ Silhouette Score for Generated Data: 0.5539153615268803
 <span class="nn">/tmp/ipykernel_646925/1408778455.py</span> in <span class="ni">analyze_clusters</span><span class="nt">(real_data, generated_data, real_labels, generated_labels)</span>
 <span class="g g-Whitespace">     </span><span class="mi">10</span> 
 <span class="g g-Whitespace">     </span><span class="mi">11</span>     <span class="c1"># Analyze cluster distribution</span>
-<span class="ne">---&gt; </span><span class="mi">12</span>     <span class="n">real_cluster_counts</span> <span class="o">=</span> <span class="n">real_data</span><span class="p">[</span><span class="s1">&#39;Cluster&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">value_counts</span><span class="p">()</span><span class="o">.</span><span class="n">sort_index</span><span class="p">()</span>
-<span class="g g-Whitespace">     </span><span class="mi">13</span>     <span class="n">generated_cluster_counts</span> <span class="o">=</span> <span class="n">generated_data</span><span class="p">[</span><span class="s1">&#39;Cluster&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">value_counts</span><span class="p">()</span><span class="o">.</span><span class="n">sort_index</span><span class="p">()</span>
+<span class="ne">---&gt; </span><span class="mi">12</span>     <span class="n">real_cluster_counts</span> <span class="o">=</span> <span class="n">real_data</span><span class="p">[</span><span class="s1">'Cluster'</span><span class="p">]</span><span class="o">.</span><span class="n">value_counts</span><span class="p">()</span><span class="o">.</span><span class="n">sort_index</span><span class="p">()</span>
+<span class="g g-Whitespace">     </span><span class="mi">13</span>     <span class="n">generated_cluster_counts</span> <span class="o">=</span> <span class="n">generated_data</span><span class="p">[</span><span class="s1">'Cluster'</span><span class="p">]</span><span class="o">.</span><span class="n">value_counts</span><span class="p">()</span><span class="o">.</span><span class="n">sort_index</span><span class="p">()</span>
 <span class="g g-Whitespace">     </span><span class="mi">14</span> 
 
 <span class="nn">~/anaconda3/lib/python3.9/site-packages/pandas/core/frame.py</span> in <span class="ni">__getitem__</span><span class="nt">(self, key)</span>
@@ -12322,7 +12322,7 @@ Silhouette Score for Generated Data: 0.5539153615268803
 <span class="g g-Whitespace">   </span><span class="mi">3805</span>             <span class="k">except</span> <span class="ne">TypeError</span><span class="p">:</span>
 <span class="g g-Whitespace">   </span><span class="mi">3806</span>                 <span class="c1"># If we have a listlike key, _check_indexing_error will raise</span>
 
-<span class="ne">KeyError</span>: &#39;Cluster&#39;
+<span class="ne">KeyError</span>: 'Cluster'
 </pre></div>
 </div>
 </div>
@@ -12330,9 +12330,9 @@ Silhouette Score for Generated Data: 0.5539153615268803
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Save the DataFrame to a CSV file</span>
-<span class="n">rounded_df</span><span class="o">.</span><span class="n">to_csv</span><span class="p">(</span><span class="s1">&#39;../../data/generated_data.csv&#39;</span><span class="p">,</span> <span class="n">index</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+<span class="n">rounded_df</span><span class="o">.</span><span class="n">to_csv</span><span class="p">(</span><span class="s1">'../../data/generated_data.csv'</span><span class="p">,</span> <span class="n">index</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
 
-<span class="c1"># The &#39;index=False&#39; parameter is used to prevent pandas from writing row indices into the CSV file.</span>
+<span class="c1"># The 'index=False' parameter is used to prevent pandas from writing row indices into the CSV file.</span>
 </pre></div>
 </div>
 </div>
@@ -12354,28 +12354,28 @@ Silhouette Score for Generated Data: 0.5539153615268803
 
             <span class="c1"># Real data bar plot</span>
             <span class="n">ax</span> <span class="o">=</span> <span class="n">axes</span><span class="p">[</span><span class="n">i</span><span class="p">,</span> <span class="mi">0</span><span class="p">]</span>
-            <span class="n">real_data</span><span class="p">[</span><span class="n">feature_name</span><span class="p">]</span><span class="o">.</span><span class="n">value_counts</span><span class="p">()</span><span class="o">.</span><span class="n">sort_index</span><span class="p">()</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">kind</span><span class="o">=</span><span class="s1">&#39;bar&#39;</span><span class="p">,</span> <span class="n">ax</span><span class="o">=</span><span class="n">ax</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s1">&#39;blue&#39;</span><span class="p">,</span> <span class="n">alpha</span><span class="o">=</span><span class="mf">0.7</span><span class="p">)</span>
-            <span class="n">ax</span><span class="o">.</span><span class="n">set_title</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;Real Data - </span><span class="si">{</span><span class="n">feature_name</span><span class="si">}</span><span class="s1">&#39;</span><span class="p">)</span>
-            <span class="n">ax</span><span class="o">.</span><span class="n">legend</span><span class="p">([</span><span class="sa">f</span><span class="s1">&#39;Real - </span><span class="si">{</span><span class="n">feature_name</span><span class="si">}</span><span class="s1">&#39;</span><span class="p">])</span>
+            <span class="n">real_data</span><span class="p">[</span><span class="n">feature_name</span><span class="p">]</span><span class="o">.</span><span class="n">value_counts</span><span class="p">()</span><span class="o">.</span><span class="n">sort_index</span><span class="p">()</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">kind</span><span class="o">=</span><span class="s1">'bar'</span><span class="p">,</span> <span class="n">ax</span><span class="o">=</span><span class="n">ax</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s1">'blue'</span><span class="p">,</span> <span class="n">alpha</span><span class="o">=</span><span class="mf">0.7</span><span class="p">)</span>
+            <span class="n">ax</span><span class="o">.</span><span class="n">set_title</span><span class="p">(</span><span class="sa">f</span><span class="s1">'Real Data - </span><span class="si">{</span><span class="n">feature_name</span><span class="si">}</span><span class="s1">'</span><span class="p">)</span>
+            <span class="n">ax</span><span class="o">.</span><span class="n">legend</span><span class="p">([</span><span class="sa">f</span><span class="s1">'Real - </span><span class="si">{</span><span class="n">feature_name</span><span class="si">}</span><span class="s1">'</span><span class="p">])</span>
 
             <span class="c1"># Generated data bar plot</span>
             <span class="n">ax</span> <span class="o">=</span> <span class="n">axes</span><span class="p">[</span><span class="n">i</span><span class="p">,</span> <span class="mi">1</span><span class="p">]</span>
-            <span class="n">generated_data</span><span class="p">[</span><span class="n">feature_name</span><span class="p">]</span><span class="o">.</span><span class="n">value_counts</span><span class="p">()</span><span class="o">.</span><span class="n">sort_index</span><span class="p">()</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">kind</span><span class="o">=</span><span class="s1">&#39;bar&#39;</span><span class="p">,</span> <span class="n">ax</span><span class="o">=</span><span class="n">ax</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s1">&#39;green&#39;</span><span class="p">,</span> <span class="n">alpha</span><span class="o">=</span><span class="mf">0.7</span><span class="p">)</span>
-            <span class="n">ax</span><span class="o">.</span><span class="n">set_title</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;Generated Data - </span><span class="si">{</span><span class="n">feature_name</span><span class="si">}</span><span class="s1">&#39;</span><span class="p">)</span>
-            <span class="n">ax</span><span class="o">.</span><span class="n">legend</span><span class="p">([</span><span class="sa">f</span><span class="s1">&#39;Generated - </span><span class="si">{</span><span class="n">feature_name</span><span class="si">}</span><span class="s1">&#39;</span><span class="p">])</span>
+            <span class="n">generated_data</span><span class="p">[</span><span class="n">feature_name</span><span class="p">]</span><span class="o">.</span><span class="n">value_counts</span><span class="p">()</span><span class="o">.</span><span class="n">sort_index</span><span class="p">()</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">kind</span><span class="o">=</span><span class="s1">'bar'</span><span class="p">,</span> <span class="n">ax</span><span class="o">=</span><span class="n">ax</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s1">'green'</span><span class="p">,</span> <span class="n">alpha</span><span class="o">=</span><span class="mf">0.7</span><span class="p">)</span>
+            <span class="n">ax</span><span class="o">.</span><span class="n">set_title</span><span class="p">(</span><span class="sa">f</span><span class="s1">'Generated Data - </span><span class="si">{</span><span class="n">feature_name</span><span class="si">}</span><span class="s1">'</span><span class="p">)</span>
+            <span class="n">ax</span><span class="o">.</span><span class="n">legend</span><span class="p">([</span><span class="sa">f</span><span class="s1">'Generated - </span><span class="si">{</span><span class="n">feature_name</span><span class="si">}</span><span class="s1">'</span><span class="p">])</span>
         
         <span class="k">else</span><span class="p">:</span>
             <span class="c1"># Real data histogram</span>
             <span class="n">ax</span> <span class="o">=</span> <span class="n">axes</span><span class="p">[</span><span class="n">i</span><span class="p">,</span> <span class="mi">0</span><span class="p">]</span>
-            <span class="n">ax</span><span class="o">.</span><span class="n">hist</span><span class="p">(</span><span class="n">real_data</span><span class="p">[</span><span class="n">feature_name</span><span class="p">],</span> <span class="n">bins</span><span class="o">=</span><span class="mi">30</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s1">&#39;blue&#39;</span><span class="p">,</span> <span class="n">alpha</span><span class="o">=</span><span class="mf">0.7</span><span class="p">)</span>
-            <span class="n">ax</span><span class="o">.</span><span class="n">set_title</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;Real Data - </span><span class="si">{</span><span class="n">feature_name</span><span class="si">}</span><span class="s1">&#39;</span><span class="p">)</span>
-            <span class="n">ax</span><span class="o">.</span><span class="n">legend</span><span class="p">([</span><span class="sa">f</span><span class="s1">&#39;Real - </span><span class="si">{</span><span class="n">feature_name</span><span class="si">}</span><span class="s1">&#39;</span><span class="p">])</span>
+            <span class="n">ax</span><span class="o">.</span><span class="n">hist</span><span class="p">(</span><span class="n">real_data</span><span class="p">[</span><span class="n">feature_name</span><span class="p">],</span> <span class="n">bins</span><span class="o">=</span><span class="mi">30</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s1">'blue'</span><span class="p">,</span> <span class="n">alpha</span><span class="o">=</span><span class="mf">0.7</span><span class="p">)</span>
+            <span class="n">ax</span><span class="o">.</span><span class="n">set_title</span><span class="p">(</span><span class="sa">f</span><span class="s1">'Real Data - </span><span class="si">{</span><span class="n">feature_name</span><span class="si">}</span><span class="s1">'</span><span class="p">)</span>
+            <span class="n">ax</span><span class="o">.</span><span class="n">legend</span><span class="p">([</span><span class="sa">f</span><span class="s1">'Real - </span><span class="si">{</span><span class="n">feature_name</span><span class="si">}</span><span class="s1">'</span><span class="p">])</span>
 
             <span class="c1"># Generated data histogram</span>
             <span class="n">ax</span> <span class="o">=</span> <span class="n">axes</span><span class="p">[</span><span class="n">i</span><span class="p">,</span> <span class="mi">1</span><span class="p">]</span>
-            <span class="n">ax</span><span class="o">.</span><span class="n">hist</span><span class="p">(</span><span class="n">generated_data</span><span class="p">[</span><span class="n">feature_name</span><span class="p">],</span> <span class="n">bins</span><span class="o">=</span><span class="mi">30</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s1">&#39;green&#39;</span><span class="p">,</span> <span class="n">alpha</span><span class="o">=</span><span class="mf">0.7</span><span class="p">)</span>
-            <span class="n">ax</span><span class="o">.</span><span class="n">set_title</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;Generated Data - </span><span class="si">{</span><span class="n">feature_name</span><span class="si">}</span><span class="s1">&#39;</span><span class="p">)</span>
-            <span class="n">ax</span><span class="o">.</span><span class="n">legend</span><span class="p">([</span><span class="sa">f</span><span class="s1">&#39;Generated - </span><span class="si">{</span><span class="n">feature_name</span><span class="si">}</span><span class="s1">&#39;</span><span class="p">])</span>
+            <span class="n">ax</span><span class="o">.</span><span class="n">hist</span><span class="p">(</span><span class="n">generated_data</span><span class="p">[</span><span class="n">feature_name</span><span class="p">],</span> <span class="n">bins</span><span class="o">=</span><span class="mi">30</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s1">'green'</span><span class="p">,</span> <span class="n">alpha</span><span class="o">=</span><span class="mf">0.7</span><span class="p">)</span>
+            <span class="n">ax</span><span class="o">.</span><span class="n">set_title</span><span class="p">(</span><span class="sa">f</span><span class="s1">'Generated Data - </span><span class="si">{</span><span class="n">feature_name</span><span class="si">}</span><span class="s1">'</span><span class="p">)</span>
+            <span class="n">ax</span><span class="o">.</span><span class="n">legend</span><span class="p">([</span><span class="sa">f</span><span class="s1">'Generated - </span><span class="si">{</span><span class="n">feature_name</span><span class="si">}</span><span class="s1">'</span><span class="p">])</span>
 
     <span class="n">plt</span><span class="o">.</span><span class="n">tight_layout</span><span class="p">()</span>
     <span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
@@ -12390,16 +12390,16 @@ Silhouette Score for Generated Data: 0.5539153615268803
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Index([&#39;sex&#39;, &#39;age_sim&#39;, &#39;lv_educ&#39;, &#39;empl_stat&#39;, &#39;marit_stat&#39;, &#39;house_memb&#39;,
-       &#39;chil_u_18_y&#39;, &#39;nation&#39;, &#39;religion&#39;, &#39;soc_econ_stat&#39;, &#39;prof_ind&#39;,
-       &#39;prof_stat&#39;, &#39;count_house&#39;, &#39;own_field&#39;, &#39;num_car_house&#39;,
-       &#39;own_rent_house&#39;, &#39;edu&#39;, &#39;temperam&#39;, &#39;ind_risk_sim&#39;, &#39;invest_exp_sim&#39;,
-       &#39;shares&#39;, &#39;corp_oblig&#39;, &#39;oth&#39;, &#39;inv_fund&#39;, &#39;cash&#39;, &#39;crypto&#39;, &#39;gov_bond&#39;,
-       &#39;deposits&#39;, &#39;income_sim&#39;, &#39;pers_exp_sim&#39;, &#39;house_exp_sim&#39;, &#39;taxes_sim&#39;,
-       &#39;transp_telecom_sim&#39;, &#39;hobby_sim&#39;, &#39;banking&#39;, &#39;bk_oprat&#39;, &#39;bk_dc&#39;,
-       &#39;bk_cc&#39;, &#39;bk_acc&#39;, &#39;ins_prop&#39;, &#39;ins_life&#39;, &#39;ins_casco&#39;, &#39;health_ins&#39;,
-       &#39;overdraft&#39;, &#39;cons_cred&#39;, &#39;mortgage&#39;, &#39;car_leas&#39;, &#39;pens_ins&#39;],
-      dtype=&#39;object&#39;)
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Index(['sex', 'age_sim', 'lv_educ', 'empl_stat', 'marit_stat', 'house_memb',
+       'chil_u_18_y', 'nation', 'religion', 'soc_econ_stat', 'prof_ind',
+       'prof_stat', 'count_house', 'own_field', 'num_car_house',
+       'own_rent_house', 'edu', 'temperam', 'ind_risk_sim', 'invest_exp_sim',
+       'shares', 'corp_oblig', 'oth', 'inv_fund', 'cash', 'crypto', 'gov_bond',
+       'deposits', 'income_sim', 'pers_exp_sim', 'house_exp_sim', 'taxes_sim',
+       'transp_telecom_sim', 'hobby_sim', 'banking', 'bk_oprat', 'bk_dc',
+       'bk_cc', 'bk_acc', 'ins_prop', 'ins_life', 'ins_casco', 'health_ins',
+       'overdraft', 'cons_cred', 'mortgage', 'car_leas', 'pens_ins'],
+      dtype='object')
 </pre></div>
 </div>
 </div>
@@ -12408,17 +12408,17 @@ Silhouette Score for Generated Data: 0.5539153615268803
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Example usage, assuming data dimensions are compatible and feature_names are provided</span>
 <span class="n">feature_names_to_plot</span> <span class="o">=</span> <span class="p">[</span>
-    <span class="c1">#&#39;age_sim&#39;, &#39;lv_educ&#39;, &#39;empl_stat&#39;, &#39;marit_stat&#39;, &#39;house_memb&#39;]#,</span>
-    <span class="c1">#&#39;chil_u_18_y&#39;, &#39;religion&#39;, &#39;soc_econ_stat&#39;, &#39;prof_ind&#39;, &#39;prof_stat&#39;]#, </span>
-    <span class="c1">#&#39;count_house&#39;, &#39;own_field&#39;]#,</span>
-    <span class="c1">#&#39;num_car_house&#39;, &#39;own_rent_house&#39;]#, &#39;edu&#39;, </span>
-    <span class="c1">#&#39;temperam&#39;, &#39;ind_risk_sim&#39;]#, </span>
-    <span class="c1">#&#39;invest_exp_sim&#39;,&#39;shares&#39;]#, </span>
-    <span class="c1">#&#39;gov_bond&#39;, &#39;deposits&#39;]#,</span>
-    <span class="c1">#&#39;income_sim&#39;, &#39;pers_exp_sim&#39;, &#39;house_exp_sim&#39;]#,</span>
-    <span class="c1">#&#39;taxes_sim&#39;,&#39;transp_telecom_sim&#39;, &#39;hobby_sim&#39;]#, &#39;banking&#39;,</span>
-    <span class="c1">#&#39;bk_oprat&#39;, &#39;bk_dc&#39;,&#39;bk_cc&#39;, &#39;bk_acc&#39;]#, </span>
-    <span class="s1">&#39;ins_casco&#39;</span><span class="p">,</span> <span class="s1">&#39;overdraft&#39;</span><span class="p">,</span> <span class="s1">&#39;cons_cred&#39;</span><span class="p">,</span> <span class="s1">&#39;car_leas&#39;</span><span class="p">]</span>  <span class="c1"># Specify feature names you are interested in</span>
+    <span class="c1">#'age_sim', 'lv_educ', 'empl_stat', 'marit_stat', 'house_memb']#,</span>
+    <span class="c1">#'chil_u_18_y', 'religion', 'soc_econ_stat', 'prof_ind', 'prof_stat']#, </span>
+    <span class="c1">#'count_house', 'own_field']#,</span>
+    <span class="c1">#'num_car_house', 'own_rent_house']#, 'edu', </span>
+    <span class="c1">#'temperam', 'ind_risk_sim']#, </span>
+    <span class="c1">#'invest_exp_sim','shares']#, </span>
+    <span class="c1">#'gov_bond', 'deposits']#,</span>
+    <span class="c1">#'income_sim', 'pers_exp_sim', 'house_exp_sim']#,</span>
+    <span class="c1">#'taxes_sim','transp_telecom_sim', 'hobby_sim']#, 'banking',</span>
+    <span class="c1">#'bk_oprat', 'bk_dc','bk_cc', 'bk_acc']#, </span>
+    <span class="s1">'ins_casco'</span><span class="p">,</span> <span class="s1">'overdraft'</span><span class="p">,</span> <span class="s1">'cons_cred'</span><span class="p">,</span> <span class="s1">'car_leas'</span><span class="p">]</span>  <span class="c1"># Specify feature names you are interested in</span>
 <span class="n">plot_feature_distributions</span><span class="p">(</span>
     <span class="n">real_data</span><span class="o">=</span><span class="n">data</span><span class="p">,</span> 
     <span class="n">generated_data</span><span class="o">=</span><span class="n">rounded_df</span><span class="p">,</span> 
@@ -12449,7 +12449,7 @@ Silhouette Score for Generated Data: 0.5539153615268803
 <span class="c1"># Compute cosine similarity</span>
 <span class="n">cosine_sim</span> <span class="o">=</span> <span class="n">cosine_similarity</span><span class="p">([</span><span class="n">mean_vector1</span><span class="p">],</span> <span class="p">[</span><span class="n">mean_vector2</span><span class="p">])</span>
 
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Cosine similarity between the two datasets: </span><span class="si">{</span><span class="n">cosine_sim</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">0</span><span class="p">]</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Cosine similarity between the two datasets: </span><span class="si">{</span><span class="n">cosine_sim</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">0</span><span class="p">]</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -12461,7 +12461,7 @@ Silhouette Score for Generated Data: 0.5539153615268803
 </div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">data</span> <span class="o">=</span> <span class="n">data</span><span class="o">.</span><span class="n">drop</span><span class="p">(</span><span class="n">columns</span><span class="o">=</span><span class="p">[</span><span class="s1">&#39;Cluster&#39;</span><span class="p">])</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">data</span> <span class="o">=</span> <span class="n">data</span><span class="o">.</span><span class="n">drop</span><span class="p">(</span><span class="n">columns</span><span class="o">=</span><span class="p">[</span><span class="s1">'Cluster'</span><span class="p">])</span>
 </pre></div>
 </div>
 </div>

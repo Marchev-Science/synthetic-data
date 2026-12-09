@@ -395,8 +395,8 @@ document.write(`
 <h2>Preview Both Datasets<a class="headerlink" href="#preview-both-datasets" title="Permalink to this heading">#</a></h2>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">demogr</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_excel</span><span class="p">(</span><span class="s1">&#39;demogr-filtered.xlsx&#39;</span><span class="p">)</span>
-<span class="n">big5</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_excel</span><span class="p">(</span><span class="s1">&#39;big5_data.xlsx&#39;</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">demogr</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_excel</span><span class="p">(</span><span class="s1">'demogr-filtered.xlsx'</span><span class="p">)</span>
+<span class="n">big5</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_excel</span><span class="p">(</span><span class="s1">'big5_data.xlsx'</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -680,15 +680,15 @@ document.write(`
 <p>The link table shows all candidate matches with their fuzzy match scores.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">left_on</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&quot;sex&quot;</span><span class="p">,</span> <span class="s2">&quot;age_sim&quot;</span><span class="p">]</span>
-<span class="n">right_on</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&quot;gender&quot;</span><span class="p">,</span> <span class="s2">&quot;age&quot;</span><span class="p">]</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">left_on</span> <span class="o">=</span> <span class="p">[</span><span class="s2">"sex"</span><span class="p">,</span> <span class="s2">"age_sim"</span><span class="p">]</span>
+<span class="n">right_on</span> <span class="o">=</span> <span class="p">[</span><span class="s2">"gender"</span><span class="p">,</span> <span class="s2">"age"</span><span class="p">]</span>
 </pre></div>
 </div>
 </div>
 </div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">match_table</span> <span class="o">=</span> <span class="n">fm</span><span class="o">.</span><span class="n">link_table</span><span class="p">(</span><span class="n">demogr</span><span class="p">,</span> <span class="n">big5</span><span class="p">,</span> <span class="n">left_on</span><span class="p">,</span> <span class="n">right_on</span><span class="p">,</span> <span class="n">left_id_col</span><span class="o">=</span><span class="s1">&#39;ind&#39;</span><span class="p">,</span> <span class="n">right_id_col</span><span class="o">=</span><span class="s1">&#39;id&#39;</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">match_table</span> <span class="o">=</span> <span class="n">fm</span><span class="o">.</span><span class="n">link_table</span><span class="p">(</span><span class="n">demogr</span><span class="p">,</span> <span class="n">big5</span><span class="p">,</span> <span class="n">left_on</span><span class="p">,</span> <span class="n">right_on</span><span class="p">,</span> <span class="n">left_id_col</span><span class="o">=</span><span class="s1">'ind'</span><span class="p">,</span> <span class="n">right_id_col</span><span class="o">=</span><span class="s1">'id'</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -1289,7 +1289,7 @@ document.write(`
 </div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">matched_results</span> <span class="o">=</span> <span class="n">fm</span><span class="o">.</span><span class="n">fuzzy_left_join</span><span class="p">(</span><span class="n">demogr</span><span class="p">,</span> <span class="n">big5</span><span class="p">,</span> <span class="n">left_on</span><span class="p">,</span> <span class="n">right_on</span><span class="p">,</span> <span class="n">left_id_col</span><span class="o">=</span><span class="s1">&#39;ind&#39;</span><span class="p">,</span> <span class="n">right_id_col</span><span class="o">=</span><span class="s1">&#39;id&#39;</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">matched_results</span> <span class="o">=</span> <span class="n">fm</span><span class="o">.</span><span class="n">fuzzy_left_join</span><span class="p">(</span><span class="n">demogr</span><span class="p">,</span> <span class="n">big5</span><span class="p">,</span> <span class="n">left_on</span><span class="p">,</span> <span class="n">right_on</span><span class="p">,</span> <span class="n">left_id_col</span><span class="o">=</span><span class="s1">'ind'</span><span class="p">,</span> <span class="n">right_id_col</span><span class="o">=</span><span class="s1">'id'</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -2564,14 +2564,14 @@ document.write(`
 <span class="o">/</span><span class="n">tmp</span><span class="o">/</span><span class="n">ipykernel_31831</span><span class="o">/</span><span class="mf">1743137490.</span><span class="n">py</span> <span class="ow">in</span> <span class="o">&lt;</span><span class="n">module</span><span class="o">&gt;</span>
 <span class="ne">----&gt; </span><span class="mi">1</span> <span class="n">matched_results</span><span class="o">.</span><span class="n">profile_report</span><span class="p">()</span>
 
-<span class="ne">NameError</span>: name &#39;matched_results&#39; is not defined
+<span class="ne">NameError</span>: name 'matched_results' is not defined
 </pre></div>
 </div>
 </div>
 </div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">del</span> <span class="n">matched_results</span><span class="p">[</span><span class="s1">&#39;corp_oblig&#39;</span><span class="p">]</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">del</span> <span class="n">matched_results</span><span class="p">[</span><span class="s1">'corp_oblig'</span><span class="p">]</span>
 </pre></div>
 </div>
 </div>
@@ -2579,7 +2579,7 @@ document.write(`
 <div class="output traceback highlight-ipythontb notranslate"><div class="highlight"><pre><span></span><span class="gt">---------------------------------------------------------------------------</span>
 <span class="ne">KeyError</span><span class="g g-Whitespace">                                  </span>Traceback (most recent call last)
 <span class="o">&lt;</span><span class="n">ipython</span><span class="o">-</span><span class="nb">input</span><span class="o">-</span><span class="mi">15</span><span class="o">-</span><span class="n">ac148c0636af</span><span class="o">&gt;</span> <span class="ow">in</span> <span class="o">&lt;</span><span class="n">module</span><span class="o">&gt;</span>
-<span class="ne">----&gt; </span><span class="mi">1</span> <span class="n">matched_results</span><span class="o">.</span><span class="n">drop</span><span class="p">([</span><span class="s1">&#39;corp_oblig&#39;</span><span class="p">])</span>
+<span class="ne">----&gt; </span><span class="mi">1</span> <span class="n">matched_results</span><span class="o">.</span><span class="n">drop</span><span class="p">([</span><span class="s1">'corp_oblig'</span><span class="p">])</span>
 
 <span class="nn">~\AppData\Roaming\Python\Python37\site-packages\pandas\core\frame.py</span> in <span class="ni">drop</span><span class="nt">(self, labels, axis, index, columns, level, inplace, errors)</span>
 <span class="g g-Whitespace">   </span><span class="mi">4310</span>             <span class="n">level</span><span class="o">=</span><span class="n">level</span><span class="p">,</span>
@@ -2604,12 +2604,12 @@ document.write(`
 
 <span class="nn">~\AppData\Roaming\Python\Python37\site-packages\pandas\core\indexes\base.py</span> in <span class="ni">drop</span><span class="nt">(self, labels, errors)</span>
 <span class="g g-Whitespace">   </span><span class="mi">5589</span>         <span class="k">if</span> <span class="n">mask</span><span class="o">.</span><span class="n">any</span><span class="p">():</span>
-<span class="g g-Whitespace">   </span><span class="mi">5590</span>             <span class="k">if</span> <span class="n">errors</span> <span class="o">!=</span> <span class="s2">&quot;ignore&quot;</span><span class="p">:</span>
-<span class="ne">-&gt; </span><span class="mi">5591</span>                 <span class="k">raise</span> <span class="ne">KeyError</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">labels</span><span class="p">[</span><span class="n">mask</span><span class="p">]</span><span class="si">}</span><span class="s2"> not found in axis&quot;</span><span class="p">)</span>
+<span class="g g-Whitespace">   </span><span class="mi">5590</span>             <span class="k">if</span> <span class="n">errors</span> <span class="o">!=</span> <span class="s2">"ignore"</span><span class="p">:</span>
+<span class="ne">-&gt; </span><span class="mi">5591</span>                 <span class="k">raise</span> <span class="ne">KeyError</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">labels</span><span class="p">[</span><span class="n">mask</span><span class="p">]</span><span class="si">}</span><span class="s2"> not found in axis"</span><span class="p">)</span>
 <span class="g g-Whitespace">   </span><span class="mi">5592</span>             <span class="n">indexer</span> <span class="o">=</span> <span class="n">indexer</span><span class="p">[</span><span class="o">~</span><span class="n">mask</span><span class="p">]</span>
 <span class="g g-Whitespace">   </span><span class="mi">5593</span>         <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">delete</span><span class="p">(</span><span class="n">indexer</span><span class="p">)</span>
 
-<span class="ne">KeyError</span>: &quot;[&#39;corp_oblig&#39;] not found in axis&quot;
+<span class="ne">KeyError</span>: "['corp_oblig'] not found in axis"
 </pre></div>
 </div>
 </div>
