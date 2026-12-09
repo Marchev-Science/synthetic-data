@@ -2,6 +2,10 @@
 
 **Methods and Code** — a collection of Python implementations covering the main approaches to synthetic tabular data generation.
 
+**Authors:** Angel Marchev · Vasil Marchev · Dimitar Lyubchev · Milena Piryankova · Aleksandar Efremov · Daniel Masarliev · Valentin Mitkov
+
+**Research project:** НИД НИ 23/2023/В — University of National and World Economy (UNWE), Sofia.
+
 **Publisher:** Eudaimonia Production Ltd., Sofia, Bulgaria
 
 **Publication DOI:** [![10.5281/zenodo.25026098](https://zenodo.org/badge/DOI/10.5281/zenodo.25026098.svg)](https://doi.org/10.5281/zenodo.25026098)
@@ -59,14 +63,6 @@ jupyter notebook
 ```
 
 Or click the rocket icon (🚀) on any page to open it directly in **Google Colab**.
-
----
-
-## Authors
-
-Angel Marchev · Vasil Marchev · Dimitar Lyubchev · Milena Piryankova · Aleksandar Efremov · Daniel Masarliev · Valentin Mitkov
-
-Research project НИД НИ 23/2023/В — University of National and World Economy (UNWE), Sofia.
 
 ---
 
